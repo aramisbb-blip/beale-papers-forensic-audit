@@ -4,7 +4,7 @@
 **Affiliation:** Independent Computational Researcher / Shelso Enterprises LLC, Miami, Florida, USA  
 **Correspondence:** `contact@shelso.com`  
 **Target Journal:** *Cryptologia* (Taylor & Francis)  
-**Code & Data Repository:** https://github.com/aramisbb-blip/beale-papers-forensic-audit (`Python >= 3.10`, zero external dependencies, plus `Rust/wgpu` GPU kernels)
+**Code & Data Repository:** https://github.com/aramisbb-blip/beale-papers-forensic-audit · **Zenodo Archival DOI:** https://doi.org/10.5281/zenodo.24737168
 
 ---
 
@@ -147,8 +147,16 @@ Evaluating the four flagged markers `[1701, 1317, 1164, 1300]`—together with `
 Moreover, the broken path `Buford's -> Enclave -> Flat Top` totals `3,005.14 poles` (`GRS80`), within `-0.86 poles` (`-14` ft over `9.4` miles) of the third contiguous pair sum `G3 = 1300 + 1706 = 3,006` (datum-invariant to `< 4` inches between `NAD27` and `WGS84`). Across `20,000` spatial Monte Carlo trials over `10,201` grid cells covering `160` sq mi, only `0.335%` (`p = 0.00335`) achieve a `5`-landmark fit `RMS_5 <= 2.49 poles` (observed `RMS_5 = 2.43 poles = 40.1` ft; joint positional-spatial **`p < 1e-9`**).
 
 Projecting `(37.412850° N, -79.666100° W)` without translation via least-squares affine georeferencing onto primary `19`th-century maps (`data/processed/historical_maps/`) lands:
-1. Within `3` pixels of the `'Y'` headwater fork of `N. Fork` (*North Fork Goose Creek*) on the **Wood (`1820–1821`) / Böÿe (`1825–1826`)** map of Virginia.
-2. Directly atop three simultaneous features on **Maj. Gen. J. F. Gilmer's `1864` Confederate Engineer map** (`1:80,000`): the exact terminus of a dashed mountain bridle path ascending from `Luck`, the headwater spring of *Camp Creek / Hemp Mill Branch*, and the sole isolated mountain homestead in the hollow, labeled **`Clayton`** (*Claytor* in `1850/1860` censuses). Deed reconstruction (`969` polygons in `experiments/06_cartography_and_routes/audit_enclave_a_deeds_and_grants.py`) places the hollow inside `1786` grant `CGB 9:678` (`John Callaway`), whose southern boundary explicitly follows **William Buford's `May 23, 1777` survey line (`CGB 23:752`)** to a spring and path, situated on Mesoproterozoic *Pedlar* charnockite with well-drained stony *Edneytown* loam (`> 5` ft to bedrock, contrasting with the cavernous Cambrian *Rome* dolomite at *Buford's*).
+1. Within `3` pixels of the `'Y'` headwater fork of `N. Fork` (*North Fork Goose Creek*) on the **Wood (`1820–1821`) / Böÿe (`1825–1826`)** map of Virginia (**Figure 1**).
+2. Directly atop three simultaneous features on **Maj. Gen. J. F. Gilmer's `1864` Confederate Engineer map** (`1:80,000`, **Figure 2**): the exact terminus of a dashed mountain bridle path ascending from `Luck`, the headwater spring of *Camp Creek / Hemp Mill Branch*, and the sole isolated mountain homestead in the hollow, labeled **`Clayton`** (*Claytor* in `1850/1860` censuses). Deed reconstruction (`969` polygons in `experiments/06_cartography_and_routes/audit_enclave_a_deeds_and_grants.py`) places the hollow inside `1786` grant `CGB 9:678` (`John Callaway`), whose southern boundary explicitly follows **William Buford's `May 23, 1777` survey line (`CGB 23:752`)** to a spring and path, situated on Mesoproterozoic *Pedlar* charnockite with well-drained stony *Edneytown* loam (`> 5` ft to bedrock, contrasting with the cavernous Cambrian *Rome* dolomite at *Buford's*).
+
+![Figure 1](../data/processed/historical_maps/boye_1826_enclaves_projected.jpg)
+
+*Figure 1. Six-landmark surveying-pole (`16.5` ft) resection (`[1701, 1317, 1164, 1300, 1496, 1780]`, `RMS_5 = 2.43 poles = 40.1` ft) projected without translation via least-squares affine georeferencing onto the John Wood (`1820–1821`) / Herman Böÿe (`1825–1826`) map of Bedford County, Virginia, converging within `3` pixels of the headwater `'Y'` fork of North Fork Goose Creek (`37.412850° N, -79.666100° W`).*
+
+![Figure 2](../data/processed/historical_maps/gilmer_1864_enclaves_projected.jpg)
+
+*Figure 2. Affine georeferenced projection of the same resection point (`37.412850° N, -79.666100° W`) onto Maj. Gen. Jeremy F. Gilmer's `1864` Confederate States Engineer Bureau map of Bedford County (`1:80,000`), landing directly atop the secluded `Clayton` (*Claytor*) mountain homestead, headwater spring, and bridle-path terminus from `Luck` along William Buford's `1777` survey line.*
 
 Crucially, `24`-ray `USGS 3DEP` optical viewshed modeling (`experiments/06_cartography_and_routes/test_geomagnetic_1820_1885_snellius.py`) reveals how `B1` was engineered: **from the hollow floor (`1,897.5` ft), `0` of `6` landmarks are visible (`100%` blocked by the `1,953–2,253` ft surrounding ridge)**, whereas `5` of `6` are visible from the adjacent rim (`< 0.4` mi). Coupled with sub-degree map-north alignment (`D = 0.00°`, `RMS = 0.76°` on secondary azimuths `[41°, 60°, 67°]`), this proves that the six `pole` distances were scaled with dividers and protractor directly off a *Bedford County* map rather than observed from the pit.
 
@@ -166,7 +174,7 @@ All five empirical pillars—GPU/NLP search closure, causal dependence on five `
 
 ## 7. Data and Code Availability Statement
 
-All canonical transcriptions, historical corpora, `USGS 3DEP` / `NOAA gufm1` / `SSURGO` datasets, `Rust/wgpu` shaders, and `46` zero-dependency `Python >= 3.10` verification scripts reproducing every table and `p`-value in this paper are publicly available under an open-source license at https://github.com/aramisbb-blip/beale-papers-forensic-audit (`CITATION.cff`).
+All canonical transcriptions, historical corpora, `USGS 3DEP` / `NOAA gufm1` / `SSURGO` datasets, `Rust/wgpu` shaders, and `46` zero-dependency `Python >= 3.10` verification scripts reproducing every table and `p`-value in this paper are publicly available under an open-source license at https://github.com/aramisbb-blip/beale-papers-forensic-audit and permanently archived at Zenodo under `DOI: 10.5281/zenodo.24737168` (https://doi.org/10.5281/zenodo.24737168).
 
 ---
 

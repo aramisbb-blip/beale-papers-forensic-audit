@@ -3,7 +3,8 @@ message: "If you use this software, forensic datasets, or statistical findings i
 type: software
 title: "The Beale Papers (1885): GPU Cryptanalysis, Typographical Causality, Eye-Scan Forensics, and Cartometric Resection"
 version: 1.0.0
-date-released: 2026-11-30
+doi: "10.5281/zenodo.24737168"
+date-released: 2026-12-01
 authors:
   - family-names: "Batista"
     given-names: "Aramis"

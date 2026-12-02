@@ -48,6 +48,7 @@ labs/**/*.csv
 README_LOCAL_ES.md
 README_EN.md
 paper_cryptologia/COVER_LETTER_CRYPTOLOGIA_EN.md
+paper_cryptologia/submission_package/
 
 # 4. Private Career, Resume & Workspace Configs (Local Only)
 career_kit/

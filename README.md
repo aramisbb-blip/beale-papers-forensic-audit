@@ -1,12 +1,13 @@
 # The Beale Papers (`1885`) — GPU Supercomputing, Forensic Statistics & Geospatial Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737168.svg)](https://doi.org/10.5281/zenodo.24737168)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B%20(Zero%20Deps)-blue.svg)](pyproject.toml)
 [![GPU Engine](https://img.shields.io/badge/GPU-Rust%20%2B%20wgpu%20%7C%20PyOpenCL%20%7C%20NVIDIA%20L40S-orange.svg)](labs/legacy_scripts_gpu_rust_phases/README.md)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--7781--9018-brightgreen.svg)](https://orcid.org/0009-0009-7781-9018)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-green.svg)](LICENSE)
 
 > **Author:** Aramis Batista *(Computer Science Engineer · Independent Computational Researcher / Shelso Enterprises LLC · Miami, FL, USA)*  
-> **ORCID:** [0009-0009-7781-9018](https://orcid.org/0009-0009-7781-9018) · **Contact:** `contact@shelso.com`  
+> **ORCID:** [0009-0009-7781-9018](https://orcid.org/0009-0009-7781-9018) · **Zenodo DOI:** [10.5281/zenodo.24737168](https://doi.org/10.5281/zenodo.24737168) · **Contact:** `contact@shelso.com`  
 > **Academic Preprint:** [`paper_cryptologia/MANUSCRIPT_CRYPTOLOGIA_EN.md`](paper_cryptologia/MANUSCRIPT_CRYPTOLOGIA_EN.md)
 
 A self-contained, zero-dependency, end-to-end reproducible computational research platform auditing the **1885 Beale Papers** (*Lynchburg, Virginia*). This repository unifies:
@@ -89,6 +90,7 @@ python3 experiments/06_cartography_and_routes/test_geomagnetic_1820_1885_snelliu
 
 * **Author:** Aramis Batista — *B.S. in Computer Science Engineering · Independent Computational Researcher / Founder at Shelso Enterprises LLC (Miami, FL, USA)*
 * **ORCID:** [https://orcid.org/0009-0009-7781-9018](https://orcid.org/0009-0009-7781-9018)
+* **Zenodo Archival DOI:** [https://doi.org/10.5281/zenodo.24737168](https://doi.org/10.5281/zenodo.24737168) (`10.5281/zenodo.24737168`)
 * **Correspondence:** `contact@shelso.com`
 * **Funding & Disclosure:** Conducted independently with no external funding; neither the author nor Shelso Enterprises LLC holds any commercial or financial interest related to the subject matter or findings of this study.
 * **Citation:** Please see [`CITATION.cff`](CITATION.cff) or cite the preprint in [`paper_cryptologia/MANUSCRIPT_CRYPTOLOGIA_EN.md`](paper_cryptologia/MANUSCRIPT_CRYPTOLOGIA_EN.md).
