@@ -1,0 +1,59 @@
+{
+  "enclave_a_coordinates": {
+    "lat": 37.41285,
+    "lon": -79.6661,
+    "elevation_ft_3dep": 1897.5
+  },
+  "macrostrat_usgs_bedrock": {
+    "enclave_a": {
+      "map_id": 3871669,
+      "unit_name": "Charnockite (Pedlar / Roses Mill suite)",
+      "age": "Mesoproterozoic (1075-1027 Ma)",
+      "lithology": "Dusky-green coarse-grained pyroxene-bearing granite to granodiorite; accessory magnetite-ilmenite",
+      "geophysical_note": "Charnockite pods in the southeastern Blue Ridge produce a moderate positive magnetic anomaly relative to adjacent biotite gneisses",
+      "karst_cave_potential": false
+    },
+    "bufords_tavern": {
+      "map_id": 2907845,
+      "unit_name": "Rome Formation / Pumpkin Valley Shale (Conasauga Group)",
+      "age": "Cambrian",
+      "lithology": "Shale, siltstone, sandstone, and 1- to 50-ft beds of dolostone and limestone",
+      "karst_cave_potential": true
+    },
+    "blue_ridge_colluvium": {
+      "map_id": 4011410,
+      "unit_name": "Granitic- to Dioritic-Clast Loamy Colluvium",
+      "age": "Holocene",
+      "lithology": "Brown to dark-brown bouldery sandy clay loam; angular granite/charnockite clasts; thickness 0.5-2.0 m (1.6-6.6 ft), thicker at base of slopes"
+    }
+  },
+  "usda_nrcs_ssurgo_bedford": [
+    {
+      "musym": "12C",
+      "muname": "Edneytown loam, 7 to 15 percent slopes, extremely stony",
+      "component": "Edneytown (80%)",
+      "drainage_class": "Well drained",
+      "slope_repr_pct": 11,
+      "restriction_kind": "Bedrock > 152 cm (> 60 in / > 5.0 ft)",
+      "depth_to_bedrock_cm": ">152"
+    },
+    {
+      "musym": "12D",
+      "muname": "Edneytown loam, 15 to 25 percent slopes, extremely stony",
+      "component": "Edneytown (80%)",
+      "drainage_class": "Well drained",
+      "slope_repr_pct": 20,
+      "restriction_kind": "Bedrock > 152 cm (> 60 in / > 5.0 ft)",
+      "depth_to_bedrock_cm": ">152"
+    },
+    {
+      "musym": "2E",
+      "muname": "Ashe gravelly sandy loam, 25 to 60 percent slopes, very stony",
+      "component": "Ashe (70%)",
+      "drainage_class": "Somewhat excessively drained",
+      "slope_repr_pct": 43,
+      "restriction_kind": "Lithic bedrock (solid unweathered charnockite)",
+      "depth_to_bedrock_cm": "51-102 (1.7-3.4 ft; deeper in footslope pockets)"
+    }
+  ]
+}

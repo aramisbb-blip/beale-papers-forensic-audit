@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, forensic datasets, or statistical findings in your research, please cite this repository and preprint as below."
+type: software
+title: "The Beale Papers (1885): GPU Cryptanalysis, Typographical Causality, Eye-Scan Forensics, and Cartometric Resection"
+version: 1.0.0
+date-released: 2026-11-30
+authors:
+  - family-names: "Batista"
+    given-names: "Aramis"
+    email: "contact@shelso.com"
+    orcid: "https://orcid.org/0009-0009-7781-9018"
+    affiliation: "Independent Computational Researcher / Shelso Enterprises LLC, Miami, FL, USA"
+repository-code: "https://github.com/aramisbb-blip/beale-papers-forensic-audit"
+url: "https://github.com/aramisbb-blip/beale-papers-forensic-audit"
+keywords:
+  - "Beale Ciphers"
+  - "Computational Cryptanalysis"
+  - "Forensic Statistics"
+  - "Monte Carlo Simulation"
+  - "GPU Computing"
+  - "Rust wgpu"
+  - "Historical GIS"
+  - "USGS 3DEP LiDAR"
+  - "Stylometry"
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Batista"
+      given-names: "Aramis"
+      email: "contact@shelso.com"
+      orcid: "https://orcid.org/0009-0009-7781-9018"
+      affiliation: "Independent Computational Researcher / Shelso Enterprises LLC, Miami, FL, USA"
+  title: "Typographical Causality, Pagination Eye-Scan Boundaries, and Surveying-Pole Cartometric Resection in the 1885 Beale Pamphlet: A Reproducible GPU and Forensic Audit"
+  year: 2026
+  url: "https://github.com/aramisbb-blip/beale-papers-forensic-audit"
+  journal: "Preprint (Submitted to Cryptologia)"

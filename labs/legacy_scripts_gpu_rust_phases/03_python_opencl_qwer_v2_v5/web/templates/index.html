@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beale Investigative Suite | Dashboard</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Roboto+Mono&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="logo">BEALE SYSTEM <span style="font-weight:100; opacity:0.6">v5.2.1</span></div>
+        <div id="system-times">
+            <span class="module-badge">START: <span id="start-time">--:--</span></span>
+            <span class="module-badge" style="background:var(--accent); color:black">ELAPSED: <span
+                    id="live-elapsed">00:00:00</span></span>
+        </div>
+    </header>
+
+    <main>
+        <!-- LEFT: Hardware & Progress -->
+        <section class="column">
+            <div class="card">
+                <h2>GPU Decipher Engine</h2>
+                <div id="gpu-stats">
+                    <div class="progress-container">
+                        <div class="progress-label">
+                            <span>Key Progress</span>
+                            <span id="gpu-pct">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="gpu-bar"></div>
+                        </div>
+                    </div>
+                    <div class="time-box">
+                        Processed: <span id="gpu-processed">0</span> / <span id="gpu-total">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top:20px; flex-grow:1">
+                <h2>Buffer Management</h2>
+                <div class="meter-container">
+                    <div class="meter-value" id="buf-current">0</div>
+                    <div class="meter-sub">ITEMS IN QUEUE</div>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-label"><span>Usage</span> <span id="buf-pct">0%</span></div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="buf-bar" style="background:#555"></div>
+                    </div>
+                </div>
+                <div class="time-box">
+                    Max Capacity: <span id="buf-max">0</span><br>
+                    Analyzers: <span id="ana-count" style="color:var(--success)">0</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CENTER: Analysis -->
+        <section class="column" style="flex: 1.5">
+            <div class="card" style="height:45%; margin-bottom:20px">
+                <h2>Frequency Analysis (Live)</h2>
+                <div class="time-box"
+                    style="margin-bottom:10px; background:rgba(0,0,0,0.3); border:1px solid var(--accent-glow); font-size: 0.8rem">
+                    Max words/pkg: <span id="max-words-stat">0</span> |
+                    Structural Hits: <span id="ana-hits" style="color:var(--accent)">0</span>
+                </div>
+                <div class="word-list" id="word-freq-list" style="height: calc(100% - 70px); overflow-y: auto;">
+                    <p style="text-align:center; color:#444; margin-top:20px">Searching...</p>
+                </div>
+            </div>
+
+            <div class="card" style="flex-grow:1">
+                <h2 style="color:var(--accent)">Top 10 High-Importance Resonances</h2>
+                <div id="top-hits-list" style="font-size: 0.75rem; font-family: 'Roboto Mono', monospace;">
+                    <p style="text-align:center; color:#444; margin-top:20px">Waiting for high-score hits...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RIGHT: Results Preview -->
+        <section class="column">
+            <div class="card" style="height:100%">
+                <h2>Analyzer Log</h2>
+                <div class="time-box" style="height:100%; overflow-y:auto; color:var(--success); font-size:0.7rem;"
+                    id="raw-log">
+                    > System Kernel Initialized...
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="completion-overlay">
+        <h1>TASK COMPLETED</h1>
+        <p>The decipher engine has finished all combinations.</p>
+        <div class="time-box" style="margin: 20px auto; width: fit-content; border: 1px solid var(--accent)">
+            Elapsed Time: <span id="final-time" style="color:var(--accent)">00:00:00</span><br>
+            Total Records Found: <span id="final-hits" style="color:var(--success)">0</span>
+        </div>
+        <p>Results have been saved to the <code>results/</code> directory.</p>
+        <div class="logo" style="margin-top:20px; font-size:1rem">BEALE SYSTEM <span
+                style="font-size:0.7rem">v5.2.1</span></div>
+    </div>
+
+    <script src="static/js/app.js"></script>
+</body>
+
+</html>

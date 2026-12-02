@@ -1,0 +1,113 @@
+{
+  "source": "Virginia Land Office Patents & Grants / Bedford Surveyors Records (compiled by Dennis Hudgins & Tom Bannister, Direct Line Software Pool Bedford.mbl)",
+  "scale_note": "10.0 MBL units = 1 Virginia pole (16.5 US Survey ft); +X = East, -Y = North",
+  "enclave_a_calibrated_mbl": [
+    -6667,
+    -62458
+  ],
+  "enclave_b_murrill_gap_mbl": [
+    -5556,
+    -64864
+  ],
+  "grants": [
+    {
+      "ref": "CGB 41:312",
+      "date_granted": "11 Jun 1799",
+      "grantee": "John Callaway & William Ewing",
+      "description": "2050a Bedford/ on the N brs. of Goose Cr.",
+      "mbl_loc": [
+        -3614.0,
+        -52573.0
+      ],
+      "verbatim_mbl": "Typ grant\nRef CGB 41:312\nDat 11 Jun 1799\nTo John Callaway & William Ewing\n! [Exd Grant Delivered to William Ewing one of the\n!proprietors 1 June 1801]\n!2 Warrants\nCon 2000a LOTW #11530 50a LOTW#322\n!to wit 2000 acres by Land Office Treasury Warrant Number 11,530,\n!and 50 acres by virtue of an exchanged Land Office Treasury\n! Warrant Number 322\n!2050a by Survey 10 February 1798\nRe 2050a Bedford/ on the N brs. of Goose Cr.\nloc -3614 -52573 F127 L0 P72 0 4 6\nPt 0. at Fealdings corner white oak on a branch near the Botetourt road\nLn N85E; 48P; Fealding \nPt 1. a pine\nLn S14E; 30P; \nPt 2. a poplar\nLn N82E; 134P; \nPt 3. a pine\nLn S35E; 214P; Ewing \nPt 4. a pine\nLn N5E; 130P; \nPt 5. a White oak\nLn N10E; 4P; Williamson\nPt 6. Pointers\nLn N60W; 62P; Ewing\nPt 7. a red oak\nLn N66W; 328P; \nPt 8. a black gum\nLn N7W; 118P; \nPt 9. McBrides branch\nLn S80W; 14P; new line\nPt 10. a red oak in Campbells line\nLn S12W; 48P; Campbell\nPt 11. a locust\nLn S58W; 78P; \nPt 12. a redoak\nLn W; 134P; \nPt 13. a poplar\nLn S25W; 70P; \nPt 14. a black oak\nLn S73W; 16P; \nPt 15. a red oak\nLn n10w; 122p; [N10W] \nPt 16. a Chesnut on Bufords line\nLn N70W; 36P; Buford\nPt 17. a White oak\nLn N84W; 36P; \nPt 18. a Chesnut\nLn N20E; 139P; \nPt 19. a red oak\nLn N; 26P; \nPt 20. a small hickory\nLn N20W; 152P; \nPt 21. a Chesnut\nLn N28W; 114P; \nPt 22. a Chesnut oak\nLn N65W; 59P; Thomas\nPt 23. a Chesnut\nLm N10W; 140P; cross a large br.\nPt 24. Pointers in Calloway's line thence off new lines\nLn S86W; 85P; from Calloway's line\nPt 25. a white oak\nLn N85W; 68P; \nPt 26. a locust\nLn S86W; 34P; \nPt 27. Pointers in Eidsons line\nLn S; 490P; Eidson\nPt 28. a red oak\nLn S85W; 50P; \nPt 29. Fallis's corner Pointers\nLn S20E; 70P; Fallis\nPt 30. a pine\nLn S10E; 88P; \nPt 31. a Chesnut\nLn S30W; 80P; \nPt 32. a Box white oak in Scott's line\nLn S42W; 20P; Scott\nPt 33. a white oake\nLn S70E; 141P; \nPt 34. a pine\nLn N75E; 108P; \nPt 35. Pointers\nLn N13E; 50P; \nPt 36. a Chesnut on Gibson's line\nLn N77W; 141P; Gibson\nPt 37. a white oak\nLn N15E; 207P; \nPt 38. a Chesnut\nLn N35E; 32P; \nPt 39. a pine\nLn S42E; 312P; \nPt 40. a pine\nLn S28E; 148P; \nPt 41. pointers\nLn S10E; 56P; \nPt 42. Pointers in Campbell's line\nLn N85E; 160P; Campbell\nPt 43. a black Gum\nLn S8E; 27P; \nPt 44. a red oake\nLn S22E; 34P; \nPt 45. Pointers\nLn N16E; 88P; \nPt 46. a red oak\nLn N45E; 76P; \nPt 47. pointers\nLn N3E; 120P; \nPt 48. a white oak\nLn N80E; 85P; \nPt 49. a poplar on a branch\nLm ;; down a br.\nPt 50. a fork and thence up the other fork of the branch\nLm ;; up the other fork of the br.\nend\n!"
+    },
+    {
+      "ref": "CGB 9:678",
+      "date_granted": "26 Jul 1787",
+      "grantee": "John Callaway Ass'ee of William Mead",
+      "description": "1800a Bedford/ on McFalls Mountain on the head branches of the S fork of Otter River",
+      "mbl_loc": [
+        -5375.0,
+        -65206.0
+      ],
+      "verbatim_mbl": "Typ grant\n!plat in Bedford Surveyors Records p.328 By WMead Asst Survr.\nRef CGB 9:678\nDat 26 Jul 1787\nTo John Callaway Ass'ee of William Mead\nCon part of a LOTW #11,984 Issued 11 May 1782\n!by Survey 10 June 1786\nRe 1800a Bedford/ on McFalls Mountain on the head branches of the S fork of Otter River\nloc -5375 -65206 F127 L0 P72 0 7 6\nPt 0. at Clarks c. hickory on the Top of McFalls Mtn\nLn s; 26p; New line\nPt 1. Sp.o.\nLn N25W; 22P;\nPt 2. r.o.\nLn S10W; 180P;\nPt 3. r.o.\nLn S75W; 48P;\nPt 4. Chesnut\nLn s; 24P;\nPt 5. Chesnut\nLn S80W; 56P;\nPt 6. an Old crnr. hickory on the top of Said Mountain\nLn s; 104p; an Old line\nPt 7. crnr. Chesnut off\nLn S40W; 80P; \nPt 8. Bushs/Burks? Branch \nLn S40W; 60p; [\"140p to\".  No distance given, assume same dir.]\nPt 9. pine\nLn N20E; 110P;\nPt 10. chesnut Oak\nLn n80E; 200P; [S80E]\nPt 11. Chesnut\nLn S20W; 16P;\nPt 12. Bufords crnr. chesnut Oak on the Widows Mountain\nLn S40E; 36P; Bufords l.\nPt 13. chesnut\nLn S80E; 40P;\nPt 14. Chesnut\nLn E; 46P;\nPt 15. Chesnut\nLn N65E; 46P;\nPt 16. poplar on a branch\nLm s35e; 80p; down a br.\nPt 17.\nLm S60E; 20P;\nPt 18. Sowerwood\nLn s25e; 60p; Burfords l.\nPt 19. chesnut\nLn s80e; 10p; Campbells l.\nPt 20. his corner\nLn n10e; 40p; off a new line\nPt 21. Tanners or Ewings crnr. ptrs.\nLn N61E; 126P; Tanner or Ewing\nPt 22. w.o.\nLn n53w; 34p; \nPt 23. w.o. of\nLn N11E; 80P; [N11E?]\nPt 24. hickory\nLn N66E; 12P;\nPt 25. Randolphs old line Robert Ewings crnr. poplar\nLn N70W; 10P; Randolphs old l. or Robert Ewing\nPt 26. r.o.\nLn N35W; 80P;\nPt 27. Sp.o.\nLn W; 16P;\nPt 28. w.o.\nLn N32W; 60P;\nPt 29. r.o.\nLn N60E; 8P;\nPt 30. Sowerwood\nLn N; 20P;\nPt 31. w.o.\nLn N30W; 40P;\nPt 32. w.o.\nLn N20E; 110p; [est dist]\nPt 33. Ewings Creek\nLm n30e; 200p; [est] up Ewings Cr.\nPt 34.\nLn n23w; 40p; Mayberry\nPt 35. Chesnut\nLn N; 36P;\nPt 36. Gap Branch and up Said branch\nLm N65W; 28P; up Gap Br.\nPt 37. Clarkes corner\nLn s; 200p; Clark\nPt 38. r.o.\nLn S42W; 128P;\nPt 39. w.o.\nLn N75W; 40P;\nPt 40. Chesnu t oak\nLn S75W; 62P;                \nPt 41. w.o. on a path\nLn N80w; 20P; \nPt 42. hickory\nLn S70W; 28P;\nPt 43. locust by a Spring\nLn N65W; 48P; \nend\n!"
+    },
+    {
+      "ref": "VPB E:190",
+      "date_granted": "20 Jul 1780",
+      "grantee": "Thomas Campbell",
+      "description": "246a Bedford/ on the Widdows Mountain",
+      "mbl_loc": [
+        -3005.0,
+        -55394.0
+      ],
+      "verbatim_mbl": "Typ grant\nRef VPB E:190\nDat 20 Jul 1780\nTo Thomas Campbell\nCon A.C. 25 Shillings Sterling\n!by Survey 23 May 1777\nRe 246a Bedford/ on the Widdows Mountain\n!adjoining William Bufords Line\nloc -3005 -55394 F127 L0 P255\nPt 0. at Ptrs. on McBrides Branch off new lines\nLn S12W; 56P;\nPt 1. a Locust\nLn S48W; 64P;\nPt 2. a r.O.\nLn W; 112P;\nPt 3. a poplar on a Branch thence down\nLm S25W; 70P; down a Br.?\nPt 4. a r.O. off\nLn S75W; 16P;\nPt 5. a r.O.\nLn N10W; 108P;\nPt 6. a Ch.\nLn N70W; 30P;\nPt 7. Hickory in sd Bufords Line\nLn N40E; 40P; Buford\nPt 8. his Crnr. Ch. off\nLn E; 32P;\nPt 9. a Sp.O.\nLn N30E; 84P;\nPt 10. a Ch.O.\nLn N; 46P;\nPt 11. a white Hickory in sd Bufords line\nLn N80E; 66P; Buford\nPt 12. his corner ch. and the Same Course 8P to\nLn n80e; 8p;\nPt 13. McBride Branch aforesaid and down as it Meanders\nLm se; 36P; down McBride Br.\nPt 14. the fork\nLm ; 104p; down 104P fm the Fork\nend\n!"
+    },
+    {
+      "ref": "CGB 9:460",
+      "date_granted": "11 Jun 1787",
+      "grantee": "Nathan Read ass'ee of William Burford",
+      "description": "713a Bedford/ on the waters of Goose Creek",
+      "mbl_loc": [
+        -12336.0,
+        -61460.0
+      ],
+      "verbatim_mbl": "Typ grant\nRef CGB 9:460\nDat 11 Jun 1787\nTo Nathan Read ass'ee of William Burford\nCon A.C. £3.S15 Sterl.\n!by Survey 26 March 1784\nRe 713a Bedford/ on the waters of Goose Creek\nloc -12336 -61460 F127 L0 P255\nPt 0. at pts. in Randolphs old patent Line\nLn s85e; 258p; Laurence McGuires New lines\nPt 1. 3 double Chesnuts\nLn N71E; 110P;\nPt 2. Chesnut\nLn N43E; 122p; xg the Bold Br.\nPt 3. 2 Chesnuts\nLn N6E; 128P;\nPt 4. 2 poplars\nLn N55W; 218P;\nPt 5. 2 W.os. in Thorps line\nLn s50w; 86p; Thorp xg Bold Br.\nPt 6. Thorps and Bufords corner\nLn S55W; 200P; \nPt 7. r.o.\nLn S14W; 194P;\nend\n!"
+    },
+    {
+      "ref": "CGB 73:67",
+      "date_granted": "29 Mar 1824",
+      "grantee": "Joseph Higginbotham",
+      "description": "150a Bedford/ on the W Side of McFalls mountain on the waters of Goose Creek",
+      "mbl_loc": [
+        -8946.0,
+        -61331.0
+      ],
+      "verbatim_mbl": "typ grant\nref CGB 73:67\ndat 29 Mar 1824\nto Joseph Higginbotham\n!Examd deld to Mr Pearson 9th Sept 1838\n!in conformity with a Survey made 6 Sep 1822\ncon LOTW #6300 issued 12 June 1818\nRe 150a Bedford/ on the W Side of McFalls mountain on the waters of Goose Creek\nloc -8946 -61331 F127 L0 P255\npt A) at Shearleys Crnr. hickory on Holstons Knob\nln n79.5e; 67p; Shearleys lines\npt B) a Chesnut\nln N6.5E; 35P;\npt C) a Chesnut \nln n75E; 55P; [S75E]\npt D) Clark's Crnr. Red Oak\nln N12E; 195p; Clark's lines, Xg the bold branch\npt E) a dead Red Oak th. new lines\nln S77W; 39P;\npt F) a Chesnut Oak\nln N87.5W; 11P;\npt G) Reads Crnr. double poplar th. with his lines\nln S6W; 128P; Reads lines\npt H) a Chesnut\nln S43W; 122p; X the bold branch\npt I) a Chesnut \nln s71w; 110p; his own lines\npt J) a double Chesnut\nln s5w; 60p; Campbells lines\npt K) ptrs.\nln S78W; 60P;\npt L) a Chesnut\nln S45W; 53P;\npt M) Eubanks Crnr. ptrs.\nln n76e; 34p; Eubanks lines\npt N) a Locust\nln S85E; 68P;\npt O) a white Oak\nln N86E; 85P;\npt P) ptrs. on Shearleys line\nln n5w; 104p; Shearley\nend\n!"
+    },
+    {
+      "ref": "CGB 23:752",
+      "date_granted": "17 Jul 1791",
+      "grantee": "William Taylor Assignee of William Buford",
+      "description": "204a Bedford/ on the Widows Mountain",
+      "mbl_loc": [
+        -5472.0,
+        -58815.0
+      ],
+      "verbatim_mbl": "typ grant\nref CGB 23:752\ndat 17 Jul 1791\nto William Taylor Assignee of William Buford\ncon A.C. £1 paid by William Tayler\n!by Survey 23 May 1777\nRe 204a Bedford/ on the Widows Mountain\n![Plat in Bedford Surveyors Records p.341, surveyed for \n!William Buford 23rd May 1777\n!on the Widdows Mountain by WMead D.S.B.C.]\nloc -5472 -58815 F127 L0 P255\npt A) at a red oak th. off\nln E; 16P;\npt B) a white oak \nln N40E; 126P;\npt C) a Chesnut \nln N15E; 48P;\npt D) a Chesnut \nln N45E; 34P;\npt E) a hickory\nln N80E; 116P;\npt F) a Chesnut \nln N25W; 60P;\npt G) a Sorel or Larel tree on Ewings Creek\nlm n60w; 20p; up Ewings Creek\npt H)\nlm N35W; 80P;\npt I) a poplar\nln S65W; 66P;\npt J) a Chesnut\nln W; 46P;\npt K) a Chesnut\nln N80W; 40P;\npt L) a Chesnut\nln S40W; 36P;\npt M) a Chesnut \nln S20E; 140P;\npt N) a white oak\nln S15W; 28P;\npt O) a white oak\nln S25W; 130P;\npt P) a Chesnut oak\nln S75E; 12P; to the Beginning\nend\n!"
+    },
+    {
+      "ref": "CGB 112:59",
+      "date_granted": "21 Dec 1855",
+      "grantee": "Thomas B. Bowyer",
+      "description": "53a Bedford/ On the head waters of Camp branch a S head fork of Otter river and the waters of Goose Creek & on the widows or Taylors mtn",
+      "mbl_loc": [
+        -7980.0,
+        -58675.0
+      ],
+      "verbatim_mbl": "typ grant\nref CGB 112:59\ndat 21 Dec 1855\nto Thomas B. Bowyer\n!Exd & Deld to ? Decb 21. 1855\n!in conformity with a Survey made 8 June 1853\ncon LOTW #21,218\nRe 53a Bedford/ On the head waters of Camp branch a S head fork of Otter river and the waters of Goose Creek & on the widows or Taylors mtn\nloc -7980 -58675 F127 L0 P255\npt A) at Eubank's crnr. chestnut oak in David Ruff's line\nln S63.5E; 39.5P; David Ruff's line\npt B) ptrs.\nln S87.5E; 26p; xg a branch at 26P\npt C) in all 56P to\nln s87.e; 30p; in all 56P to\npt D) Ruff's crnr. chestnut \nln S77.5E; 42.5P;\npt E) a double chestnut th. with Onsby's line\nln N75.5E; 39P; Onsby\npt F) a chestnut\nln S10E; 14P;\npt G) a large chestnut oak crnr. to Solomon Williamson's & Mildred Daugherty\nln s46.5w; 71p; Solomon Williamson\npt H) ptrs. \nln N79W; 49P;\npt I) a pile of stone near a large rock in a field\nln S41.5W; 39.5P;\npt J) a large Chestnut Eubank's crnr. \nln N25.2W; 112P; Eubank, to the begnining\nend\n!"
+    },
+    {
+      "ref": "CGB 109:698",
+      "date_granted": "1 Jun 1854",
+      "grantee": "George R. Luck",
+      "description": "121a Bedford/ on the waters of Folly run, a W branch of the N fork of Goose creek",
+      "mbl_loc": [
+        -12691.0,
+        -65791.0
+      ],
+      "verbatim_mbl": "typ grant\nref CGB 109:698\ndat 1 Jun 1854\nto George R. Luck\n!in conformity with a survey made 27 Oct 1853\ncon LOTW #18,196\nRe 121a Bedford/ on the waters of Folly run, a W branch of the N fork of Goose creek\nloc -12691 -65791 F127 L0 P255\npt A) at sd Lucks and Read's crnr. pine\nln n26.25w; 110.5p; Read's line\npt B) pointers pine \nln N49.5E; 62P;\npt C) a stake on a hill side in a Tobacco field, pointers called for in Read's patent\nln N35W; 134P;\npt D) a stake near the point of a ridge in a Tobacco field, Red oak called for \nln N52W; 34P;\npt E) a stake and pile of rocks  (a pine called for to a survey made for Ferrel, \n!also to a grant of 374 acres made to Richard Davis) \n!Thence with Ferrils now Read's line S23 1/8W 113P to\nln s23.125w; 113p; Ferrils now Read's line\npt F) a stake in Caleb Williamson's line\n!and with the same \nln S16.25E; 74.1p; Caleb Williamson, Xg a branch\npt G) Williamson's & Luck's crnr. Chestnut and th. with the line of the latter\nln S54.25E; 160.6P; Luck's line, to the beginning\nend\n!"
+    },
+    {
+      "ref": "CGB 74:37",
+      "date_granted": "5 May 1825",
+      "grantee": "Richard Gwatkins and Elizabeth Gwatkins Devisees of James Gwatkins Deceased",
+      "description": "320.5a Bedford/ on the N head waters of Goose Creek and on the SW Side of McFalls mtn",
+      "mbl_loc": [
+        -9076.0,
+        -65781.0
+      ],
+      "verbatim_mbl": "typ grant\nref CGB 74:37\ndat 5 May 1825\nto Richard Gwatkins and Elizabeth Gwatkins Devisees of James Gwatkins Deceased\n!Examd October 31st 1830? Delivered to Wm Oley\n!in conformity with a Survey made 5 August 1820\ncon LOTW #3677 issued 4 June 1816\nRe 320.5a Bedford/ on the N head waters of Goose Creek and on the SW Side of McFalls mtn\nloc -9076 -65781 F127 L0 P255\npt A) at his own corner white Oak\nln s32w; 68p; his own lines, [S32W or S52W] \npt B) a pine\nln S16W; 27P;\npt C) Thompsons corner double white Oak\nlm s55e; 200p; Thompson, up the bald branch\npt D) a Double poplar Th. off and new lines\nln N41E; 87P;\npt E) a Small Chesnut Oak\nln N60E; 13P;\npt F) a poplar in Ewing's line\nln N28.75E; 48P; Ewing\npt G) a Spanish Oak th. off and new lines\nln N35E; 23P;\npt H) a dogwood and hickory near the new gap path\nlm N60E; 31p; 31P or 51P\npt I) a pine\nln N5E; 21P;\npt J) a Small Chesnut Oak\nln N41E; 28P;\npt K) a Chesnut\nln N11E; 77P;\npt L) a Chesnut Oak\nln S80W; 30P;\npt M) a Chesnut Oak in Harrises line \nln S25.75W; 25P; Harris\npt N) a Chesnut Oak\nln N89W; 33P;\npt O) pointers\nln N40W; 110P;\npt P) pointers in his own line\nln S11W; 51P; his own lines\npt Q) a Chesnut\nln S56W; 103P;\npt R) pointers\nln S43.25W; 60P; to the beginning\nend\n!"
+    }
+  ]
+}

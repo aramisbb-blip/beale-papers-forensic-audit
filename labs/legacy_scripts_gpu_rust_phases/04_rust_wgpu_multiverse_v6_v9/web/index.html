@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beale Cipher Cracker V6.0 | Dashboard</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">BEALE CIPHER CRACKER <span class="version">v6.0</span></div>
+        <div class="tech-stack">Rust + wgpu + QWER Protocol</div>
+    </header>
+
+    <main>
+        <!-- GPU Status -->
+        <section class="card">
+            <h2>🎮 GPU Engine Status</h2>
+            <div class="status-text" id="gpu-status">Initializing...</div>
+            <div class="progress-container">
+                <div class="progress-label">
+                    <span>Progress</span>
+                    <span id="progress-pct">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat">
+                    <div class="stat-label">Processed</div>
+                    <div class="stat-value" id="processed">0</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-label">Total</div>
+                    <div class="stat-value" id="total">0</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-label">Results Found</div>
+                    <div class="stat-value accent" id="results-count">0</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Results -->
+        <section class="card results-card">
+            <h2>🏆 Top 10 High-Score Hits</h2>
+            <div id="results-list" class="results-list">
+                <p class="placeholder">Waiting for GPU results...</p>
+            </div>
+        </section>
+
+        <!-- Controls -->
+        <section class="card controls-card">
+            <h2>⚙️ Controls</h2>
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="saveResults()">💾 Save Results</button>
+                <button class="btn btn-danger" onclick="stopEngine()">⏹️ Stop Engine</button>
+            </div>
+            <div class="connection-status">
+                <span class="status-dot" id="ws-status"></span>
+                <span id="ws-text">Connecting...</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="static/app.js"></script>
+</body>
+</html>

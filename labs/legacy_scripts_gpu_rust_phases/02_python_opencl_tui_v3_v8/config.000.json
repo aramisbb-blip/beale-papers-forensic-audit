@@ -1,0 +1,63 @@
+{
+  "system_id": "BEALE_VIGENERE_MUTANT_V6",
+  "protocol_version": "1.5",
+  "network": {
+    "buffer_ip": "127.0.0.1",
+    "producer_port": 5000,
+    "analyzer_port": 6000,
+    "monitor_port": 7000,
+    "handshake_retry_seconds": 5
+  },
+  "gpu_settings": {
+    "devices_to_use": [0],
+    "vowel_threshold_pct": 35.0,
+    "max_temp_limit": 85,
+    "enable_file_log": false
+  },
+  "buffer_fifo": {
+    "max_queue_size": 200000,
+    "enable_file_log": false
+  },
+  "vigenere_settings": {
+    "mode_comment": "BRUTE_FORCE or DICTIONARY",
+    "mode": "BRUTE_FORCE", 
+    "use_mutations": true,
+    "dictionary_words": [
+	    "BEALE", "THOMAS", "JEFFERSON", "SAMUEL", "ELIZABETH", "MARTHA",
+	    "COLE", "JAMES", "WILLIAM", "MILLER", "MORRISS", "ROBERT", "SARAH",
+	    "LYNCHBURG", "RICHMOND", "VIRGINIA", "BEDFORD", "MONTICELLO", 
+	    "BUFFALO", "STLOUIS", "MISSOURI", "SANTAFE", "NEW_MEXICO",
+	    "WASHINGTON", "FRANKLIN", "LAFAYETTE", "JEFFERSON_COUNTY",
+	    "PLANTERS", "HOTEL", "WASHINGTON_INN", "TAVERN", "STAGECOACH",
+	    "TREASURE", "GOLD", "SILVER", "JEWELS", "IRON", "POTOMAC",
+	    "JAMES_RIVER", "BLUE_RIDGE", "PEAKS_OF_OTTER", "KANAWHA",
+	    "HUNTER", "CLARK", "LEWIS", "BOONE", "CROCKETT", "JACKSON",
+	    "SMITH", "ADAMS", "HANCOCK", "FRANKLIN", "MADISON", "MONROE",
+	    "POT", "CAVE", "UNDER", "VAULT", "ROCK", "WATER", "COUNTY",
+	    "FEET", "SIX"
+	],
+    "brute_force": {
+      "range_start": -100,
+      "range_end": 100,
+      "key_length": 3
+    }
+  },
+  "cipher_settings": {
+    "file": "beale_cipher1.txt",
+    "target_ranges": [{"start_pos": 21, "length": 40}]
+  },
+  "dictionary_settings": {
+    "file": "dictionary_words_v2.csv",
+    "index_col": "index",
+    "word_col": "word",
+    "char_pos": "1"
+  },
+  "cpu_analyzer": {
+    "keywords": [
+    	"gold", "silver", "beale", "lynchburg", "treasure", "deposited", "money", "iron",
+    	"cave", "rock", "vault", "water", "under", "feet", "county", "stone"
+	],
+	"enable_file_log": false,
+	"terminate_on_shutdown": false
+  }
+}

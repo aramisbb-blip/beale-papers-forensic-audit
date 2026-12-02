@@ -1,0 +1,293 @@
+{
+    "project": "Beale V10 Ultimate",
+    "last_updated": "2026-01-24T18:17:19.824400",
+    "version": "10.0.0",
+    "ciphers": [
+        {
+            "id": "B1",
+            "source_file": "curated/beale_cipher1.txt",
+            "description": "Beale Cipher No. 1 - Treasure Location",
+            "checksum": "196803e18579c5b52868295ea8323415636f197e55db934119e80aa391a2027b",
+            "size_bytes": 1855,
+            "status": "ready"
+        },
+        {
+            "id": "B1_F999",
+            "source_file": "curated/beale_cipher1_filtered_999.txt",
+            "description": "Beale Cipher No. 1 - Filtered (Numbers > 999 removed)",
+            "checksum": "51f2572fad544a5df9cc1a28bbbf119a9454ffb707806ebaf636d310e87075e1",
+            "size_bytes": 1760,
+            "status": "ready"
+        },
+        {
+            "id": "B1_F1320",
+            "source_file": "curated/beale_cipher1_filtered_1320.txt",
+            "description": "Beale Cipher No. 1 - Filtered (Numbers > 1320 removed)",
+            "checksum": "e0304830e4dc42d465785cdfed52b0507fcd28d81fcf8653010ac25b057efb0d",
+            "size_bytes": 1805,
+            "status": "ready"
+        },
+        {
+            "id": "B1_EXPLODED",
+            "source_file": "curated/beale_cipher1_exploded_markers.txt",
+            "description": "Beale Cipher No. 1 - Markers exploded into digits",
+            "checksum": "07a9a8e1d2059c21105d418ccb129810c0e3fe4dfc232a989abd906e789191e9",
+            "size_bytes": 1885,
+            "status": "ready"
+        },
+        {
+            "id": "B1_EXPLODED_PAIRS",
+            "source_file": "curated/beale_cipher1_exploded_pairs.txt",
+            "description": "Beale Cipher No. 1 - Markers exploded into pairs of digits",
+            "checksum": "9916be31804725f18a33fbc4d771966e73c69affe2acdb4d6f3d5d9f8d5f4d07",
+            "size_bytes": 1862,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FIRST",
+            "source_file": "curated/beale_cipher1_marker_first_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by first digit",
+            "checksum": "df96b7dadbd5ed6f692b771c5465cd1d39b5d91f63390129012a6c16480572d3",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_SECOND",
+            "source_file": "curated/beale_cipher1_marker_second_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by second digit",
+            "checksum": "f1a6dfeed02a6e4a108ba29ec26f0d8c948ddf1a53c15bee44344da7dc80a92b",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_THIRD",
+            "source_file": "curated/beale_cipher1_marker_third_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by third digit",
+            "checksum": "fc28a8effad77d52b510ecb2bffeced3d4fd19c07f6e87b925e34cff612c177c",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FOURTH",
+            "source_file": "curated/beale_cipher1_marker_fourth_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by fourth digit",
+            "checksum": "0fae578f9d28eedbd1d7be58f5019d15b166c46de3e5c75ce8a7c2dddcd3a2dc",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FIRST_TWO",
+            "source_file": "curated/beale_cipher1_marker_first_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by first two digits",
+            "checksum": "650e5c9398298078a762688b2e639d37b2c32818d5d731451133f0d978a826f3",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_LAST_TWO",
+            "source_file": "curated/beale_cipher1_marker_last_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by last two digits",
+            "checksum": "d3a9942be646b5ebcae743b976600e84eeeb894ada55d0b251241c8e5ad68b1e",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_MIDDLE_TWO",
+            "source_file": "curated/beale_cipher1_marker_middle_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by middle two digits",
+            "checksum": "c788066be84ee496d7225097df58b64739c9524dadd113cefc5c14b239225261",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B2",
+            "source_file": "curated/beale_cipher2.txt",
+            "description": "Beale Cipher No. 2 - Treasure Contents",
+            "checksum": "46841a40c7973f4dd621d5151d5246ff3b3f06d2ae7574fbf026703cc13b1c28",
+            "size_bytes": 2593,
+            "status": "ready"
+        },
+        {
+            "id": "B3",
+            "source_file": "curated/beale_cipher3.txt",
+            "description": "Beale Cipher No. 3 - Heirs List",
+            "checksum": "34f04d1f40a494a288ffa7e57fdf65a09251a3512eba158ac44a86a13784a07b",
+            "size_bytes": 2122,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_0",
+            "source_file": "curated/beale_cipher1_block_0.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 0",
+            "checksum": "7f74a669e0cf0df8e946ae456356ed7750cd81e24a0fa789476a28a0213d2af5",
+            "start_index_in_original": 0,
+            "start_markers": [],
+            "size_bytes": 9,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_1",
+            "source_file": "curated/beale_cipher1_block_1.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 1",
+            "checksum": "4ed18738376de86eadf25d2cb839ce3f8e5e69a2c95ed0aa6fe0828ad8aecd89",
+            "start_index_in_original": 3,
+            "start_markers": [
+                1701
+            ],
+            "size_bytes": 16,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_2",
+            "source_file": "curated/beale_cipher1_block_2.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 2",
+            "checksum": "c77697fd191d92745b5a5208ff487e903dfcc2d83c9304c2ba2614d7d6c5bf2c",
+            "start_index_in_original": 8,
+            "start_markers": [
+                1629
+            ],
+            "size_bytes": 83,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_3",
+            "source_file": "curated/beale_cipher1_block_3.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 3",
+            "checksum": "3c54c098517acd60967ae4e49321ba3c72e42ee33d8a8422d1042473612511e4",
+            "start_index_in_original": 33,
+            "start_markers": [
+                2018
+            ],
+            "size_bytes": 497,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_4",
+            "source_file": "curated/beale_cipher1_block_4.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 4",
+            "checksum": "54bb1640b3503449bb06c5a02d0fa7c5733815b2d7cc7b7431839d65ce89e317",
+            "start_index_in_original": 170,
+            "start_markers": [
+                2160,
+                1780
+            ],
+            "size_bytes": 779,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_5",
+            "source_file": "curated/beale_cipher1_block_5.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 5",
+            "checksum": "4c9cd494b6e9edb843f8b0927aca123c6128f0ea1058f3efa2a988f0628f4a9d",
+            "start_index_in_original": 390,
+            "start_markers": [
+                1496,
+                1817
+            ],
+            "size_bytes": 183,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_6",
+            "source_file": "curated/beale_cipher1_block_6.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 6",
+            "checksum": "2ad5fa473ec197a6f36039e5e8818ef4f253b6ea496037cadbd9176613ede8d7",
+            "start_index_in_original": 442,
+            "start_markers": [
+                1431
+            ],
+            "size_bytes": 42,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_7",
+            "source_file": "curated/beale_cipher1_block_7.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 7",
+            "checksum": "d818af9cf309d90fcf15ca603c25ca2c35db1efa697f24bca4c5e00b3b2d994d",
+            "start_index_in_original": 454,
+            "start_markers": [
+                1706
+            ],
+            "size_bytes": 152,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_8",
+            "source_file": "curated/beale_cipher1_block_8.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 8",
+            "checksum": "fdb2c5043799d2e7a40fd72d785d399e3fc845425691d45f90721880afc698f8",
+            "start_index_in_original": 495,
+            "start_markers": [
+                2906
+            ],
+            "size_bytes": 86,
+            "status": "ready"
+        }
+    ],
+    "dictionaries": [
+        {
+            "id": "DOI_PLAIN",
+            "source_file": "dictionaries/declaration_of_independence_without_names.txt",
+            "type": "book",
+            "description": "Declaration of Independence (standard)",
+            "checksum": "3430239a9c932bc57188af5ccf22713a22f154d0eee5f3a2127d7e42b3bf43dd",
+            "word_count": 1321,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_HEADED",
+            "source_file": "dictionaries/doi_without_names_headed.txt",
+            "type": "book",
+            "description": "DOI (standard) with 'declaration of independence' header",
+            "checksum": "b12924e64c653b19641ca90f583f29468efeba994e4be41d409119ef219c7e6b",
+            "word_count": 1324,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_FULL",
+            "source_file": "dictionaries/declaration_of_independence_with_names.txt",
+            "type": "book",
+            "description": "Declaration of Independence with Signers",
+            "checksum": "03cef24c9f4607010ff8118328fbc0bf9e5487bf51c4f5d41138cf71a77ff1b8",
+            "word_count": 1460,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_FULL_HEADED",
+            "source_file": "dictionaries/doi_with_names_headed.txt",
+            "type": "book",
+            "description": "DOI (Full) with 'declaration of independence' header",
+            "checksum": "8b28d981eae4697bab431a4ad72d489b472cf48bc22c78a80d334effaae34491",
+            "word_count": 1463,
+            "status": "ready"
+        },
+        {
+            "id": "C2_DECIPHERED",
+            "source_file": "dictionaries/beale_cipher2_deciphered.txt",
+            "type": "book",
+            "description": "Deciphered text from Cipher 2",
+            "checksum": "362910322bab3ac7328ab9ca732ae44949229ff7d24621167368de1b4128fba9",
+            "word_count": 163,
+            "status": "ready"
+        },
+        {
+            "id": "SEMANTIC_CORE",
+            "source_file": "dictionaries/semantic_keywords.txt",
+            "type": "keyword_list",
+            "description": "Merged semantic keywords from V5/V6",
+            "checksum": "b29b683e8fbbbc8ba9486f641a6217ec33b7f6fa415f6bb344b568285be3a371",
+            "word_count": 344,
+            "status": "ready"
+        }
+    ],
+    "keys": [
+        {
+            "id": "KEY_SEMANTIC_KEYS_STOPSPADE_REFINEMENT",
+            "source_file": "keys/semantic/keys_stopspade_refinement.txt",
+            "category": "semantic",
+            "checksum": "a95a477dbb01303314ca969e28639c1df170c446afd0861f193ccb7883626eab",
+            "key_count": 811,
+            "status": "ready"
+        }
+    ]
+}

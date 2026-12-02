@@ -1,0 +1,118 @@
+{
+	"system_id": "BEALE_VIGENERE_MUTANT_V6",
+	"protocol_version": "1.6.4",
+	"network": {
+		"buffer_ip": "127.0.0.1",
+		"producer_port": 5000,
+		"analyzer_port": 6000,
+		"monitor_port": 7000,
+		"handshake_retry_seconds": 5
+	},
+	"gpu_settings": {
+		"devices_to_use": [0],
+		"vowel_threshold_pct": 15.0,
+		"max_temp_limit": 85,
+		"enable_file_log": false
+	},
+	"buffer_fifo": {
+		"max_queue_size": 200000,
+		"enable_file_log": false
+	},
+	"vigenere_settings": {
+		"mode_comment": "BRUTE_FORCE or DICTIONARY",
+		"mode": "BRUTE_FORCE", 
+		"use_mutations": true,
+		"dictionary_words": [
+			"gold", "silver", "jewels", "deposited", "buried", "iron", "pot", "cave", "excavation",
+			"location", "feet", "inches", "yards", "miles", "north", "south", "east", "west",
+			"direction", "distance", "water", "creek", "river", "mountain", "rock", "hill", "valley",
+			"trees", "tree", "bluff", "spring", "Lynchburg", "Richmond", "Virginia", "Bedford", "County",
+			"Missouri", "St. Louis", "Santa Fe", "western", "territory", "Beale", "Samuel", "James",
+			"Cole", "William", "Miller", "Thomas", "Morris", "Agent", "party", "treasure", "fortune",
+			"wealth", "safety", "secure", "hidden", "secret", "depth", "surface", "marked",
+			"hundred", "thousand", "pounds", "weight", "boxes", "casks", "content", "value",
+			"property", "owners", "dated", "letter", "document", "cipher", "key", "number", "under",
+			"statement", "following", "point", "place", "ground", "stone", "large", "small",
+			"natural", "original", "search", "find", "discovery", "encampment", "wagon",
+			"transported", "mining", "expedition", "years", "months", "days", "left", "remains",
+			"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+			"northeast", "northwest", "southeast", "southwest", "northern", "southern", "eastern",
+			"right", "left", "straight", "side", "beside", "opposite", "towards", "beyond",
+			"parallel", "perpendicular", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen",
+			"sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty",
+			"sixty", "seventy", "eighty", "ninety", "branch", "run", "watercourse", "rivulet",
+			"stream", "brook", "course", "flow", "current", "volume", "discharge", "streamflow",
+			"bed", "bank", "dig", "digging", "placed", "moved", "carried", "contained",
+			"consists", "filled", "covered", "concealed", "secured", "reached", "measured",
+			"starting", "marking", "situated", "lies", "stands", "locked", "opened", "wrapped",
+			"packed", "heaped", "start", "beginning", "end", "final", "from", "by", "through",
+			"mark", "measure", "coins", "bars", "bullion", "dust", "lid", "sealed", "tied",
+			"canvas", "fine", "pure", "total", "slope", "summit", "base", "gap", "flat", "stump",
+			"log", "fence", "path", "road", "clay", "sand", "mud", "rods", "paces", "degrees",
+			"until", "past", "across", "between", "above", "center", "middle", "corner", "turn",
+			"follow", "stop", "pass", "see", "look", "notice", "appear", "heirs", "behalf",
+			"trust", "friend", "deposit"
+		],
+		
+		"brute_force": {
+			"base_key": ["A", "B", "C", "B", "C", "A", "D", "E"],
+			"numbers": {
+				"A": [97, 98, 99],
+				"B": [-78, -77, -76],
+				"C": [63, 64, 65],
+				"D": [14, 17, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, -1,
+					-2, -3, -4, -5, -6, -7, -8, -9, -10], 
+				"E": [14, 17, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, -1,
+					-2, -3, -4, -5, -6, -7, -8, -9, -10]
+			}
+		}
+	},
+	"cipher_settings": {
+		"file": "extract_less_than_v001/beale_cipher1_LD1321.txt",
+		"target_ranges": [{"start_pos": 1, "length": 476}]
+	},
+	"dictionary_settings": {
+		"file": "dictionary_words_v2.csv",
+		"index_col": "index",
+		"word_col": "word",
+		"char_pos": "1"
+	},
+	"cpu_analyzer": {
+		"keywords": [
+			"gold", "silver", "jewels", "deposited", "buried", "iron", "pot", "cave", "excavation",
+			"location", "feet", "inches", "yards", "miles", "north", "south", "east", "west",
+			"direction", "distance", "water", "creek", "river", "mountain", "rock", "hill", "valley",
+			"trees", "tree", "bluff", "spring", "Lynchburg", "Richmond", "Virginia", "Bedford", "County",
+			"Missouri", "St. Louis", "Santa Fe", "western", "territory", "Beale", "Samuel", "James",
+			"Cole", "William", "Miller", "Thomas", "Morris", "Agent", "party", "treasure", "fortune",
+			"wealth", "safety", "secure", "hidden", "secret", "depth", "surface", "marked",
+			"hundred", "thousand", "pounds", "weight", "boxes", "casks", "content", "value",
+			"property", "owners", "dated", "letter", "document", "cipher", "key", "number", "under",
+			"statement", "following", "point", "place", "ground", "stone", "large", "small",
+			"natural", "original", "search", "find", "discovery", "encampment", "wagon",
+			"transported", "mining", "expedition", "years", "months", "days", "left", "remains",
+			"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+			"northeast", "northwest", "southeast", "southwest", "northern", "southern", "eastern",
+			"right", "left", "straight", "side", "beside", "opposite", "towards", "beyond",
+			"parallel", "perpendicular", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen",
+			"sixteen", "seventeen", "eighteen", "nineteen", "twenty", "thirty", "forty", "fifty",
+			"sixty", "seventy", "eighty", "ninety", "branch", "run", "watercourse", "rivulet",
+			"stream", "brook", "course", "flow", "current", "volume", "discharge", "streamflow",
+			"bed", "bank", "dig", "digging", "placed", "moved", "carried", "contained",
+			"consists", "filled", "covered", "concealed", "secured", "reached", "measured",
+			"starting", "marking", "situated", "lies", "stands", "locked", "opened", "wrapped",
+			"packed", "heaped", "start", "beginning", "end", "final", "from", "by", "through",
+			"mark", "measure", "coins", "bars", "bullion", "dust", "lid", "sealed", "tied",
+			"canvas", "fine", "pure", "total", "slope", "summit", "base", "gap", "flat", "stump",
+			"log", "fence", "path", "road", "clay", "sand", "mud", "rods", "paces", "degrees",
+			"until", "past", "across", "between", "above", "center", "middle", "corner", "turn",
+			"follow", "stop", "pass", "see", "look", "notice", "appear", "heirs", "behalf",
+			"trust", "friend", "deposit"
+		],
+		"keywords_not_used_coment": [
+			"N", "S", "E", "W", "NE", "NW", "SE", "SW"
+		],
+		"enable_file_log": false,
+		"terminate_on_shutdown": false
+	}
+}

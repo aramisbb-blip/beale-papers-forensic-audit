@@ -1,0 +1,9 @@
+Script Name: decipher_beale_generic_v002.py
+Execution Date: 2026-01-06 22:10:41
+Parameters: dictionary_words.csv, word, 1, I, 0, 0, beale_cipher2.txt, 00000000001.txt
+Statistics:
+ - Total coded items: 761
+ - Successfully deciphered: 761
+ - Unknown/Missing [?]: 0
+------------------------------------------------
+ihacedeposotedinthecopntoolbedotrtaboupfourmilesfrombulordsinaneicacationorcaultsiifestbelowthesurlacsofthhgtoundtsfotlowingarticissbeaongingjoiotlotothepartfeswhoslnamfsategicetinnumberthrffhttewiththofirstdepositcottistcdoftenhptdredandloprteenpouetsofgoldatdtsirtoeightsuodtedandtweicepoundsofsilcerdepositednoceighteennineteenthesecondwatabdsdecfighteentwentoonlbntaonsisttdocninetffnhuedredandsecenpoundsoogoldbtdtwelcehundtedatdeightoeightofsilceraisotewelsobtainedinsttouitineichangetosbcstransportationatdcaluelaathirteetrhousanddtllarstheaboceissecutflopackhdittonpotswitswrotcocgrsthecaultisrougslolinedwttsstoneandthecesselrrestonsolidstoneandarecocsrfduiahothttspapernuaberonedescrialrthcoiaatlocalitoootstcarltttthatnodifoicultowillcesadttfindingit

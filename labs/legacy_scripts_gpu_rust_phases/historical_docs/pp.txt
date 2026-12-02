@@ -1,0 +1,3 @@
+Combinations should be constructed across all words from the dictionaries—either prepending or appending them. I want to generate dictionaries where the words are written in reverse (as if read backwards) so they can be used for fast passes, cross-combinations among themselves, or combined with forward-ordered words from the other dictionaries.
+
+I canceled the execution because the algorithm restarted several times, apparently due to insufficient memory. Error in log: Runner killed (SIGKILL), exit code: 137. Most often this happens when the process runs out of memory. Consider increasing or reserving memory to avoid unexpected termination: https://modal.com/docs/guide/resources

@@ -1,0 +1,45 @@
+Fix the TUI so that it has a top header showing the script name and version, and a footer occupying 1/3 of the screen height to display the log. The central panel should display processing statistics and a scrollable content window showing only keywords that had matches and their hit counts.
+
+
+
+
+Here are the new results with the updated word list and curated number list for three-position key combinations. With this new tuning, I am sharing a CSV containing the brute-force decipherment results for positions 1 to 60 of Cipher Document 1. Analyze and study these results to find patterns, correspondences, shifts, and other variables suggesting the structure and values of the key.
+
+
+
+
+
+
+Here are the new results with the updated word list and curated number list for decipherment key combinations. With this new tuning, I am sharing three CSV files with different key lengths (2, 3, and 4). These files contain the brute-force decipherment results for positions 1 to 20 of Cipher Document 1. Analyze and study these results to find patterns, correspondences, shifts, and other variables suggesting the structure and values of the key.
+
+
+
+
+
+Use the new configuration and the latest script `beale_vigenere_breaker_gpu_v8.2.py` as a base to create a new script following these guidelines for generating decipherment keys:
+
+- Inside `"brute_force": {}`, define a `"base_key"`, for example `"base_key": ["X", "Y", "Z"]`, and another field `"numbers": {"X": [95], "Y": [-86, -85, -84, 56], "Z": [10, 15, 13, -6, 81, -37]}`. This constructs decipherment key combinations by substituting the numbers from each corresponding list for `"X, Y, Z"` or longer distributions.
+
+
+
+
+Here are the new results with the updated word list and curated number list for length-3 decipherment key combinations. I used a `"vowel_threshold_pct"` of `15.0` in `"gpu_settings"`. With this new tuning, I am sharing a CSV file containing the brute-force decipherment results for the entire Cipher Document 1 after removing positions with values greater than 1320. Analyze and study these results to find patterns, correspondences, shifts, and other variables suggesting the structure and values of the key.
+
+
+
+"brute_force001": {
+			"base_key": ["X", "Y", "Z"],
+			"numbers": {
+				"X": [95, -81],
+				"Y": [-81, -82, -83, -87, -88, -89, -91, -93, -97, -99, -100, -73, -64, -51,
+					-27, -2, -1, 4, 13, 17, 19, 22, 31, 33, 46, 49, 56, 61, 69, 71, 72, 75, 88, 92, 95],
+				"Z": [-81, -82, -83, -87, -88, -89, -91, -93, -97, -99, -100, -73, -64, -51,
+					-27, -2, -1, 4, 13, 17, 19, 22, 31, 33, 46, 49, 56, 61, 69, 71, 72, 75, 88, 92, 95]
+			}
+		},
+		
+		
+		
+		
+		
+F U S S U A E O H R T H A T I O T H R S D E U R T W H E T A T T A O L O P R S D L U W A C A W A W U N A T O A W S C O P W A T T I A A O S T W T A A T U O A W S C O P W A T T I A A O A P D W W T A A T U O A W S C O P W A T C T A W W U W A S W O W W T A W W U N U W T O W W S C O P W A T T I A A O S T W W U N U O A W S C O P W A T T I A A O S S T W W T A W W U N U O A W S C O P W A E I W C O A W C O A A H W W T A W W U N A T O A W S C O P W A T T I A A W C O A S T W W T A W W U N U O A W S C O P W A E I W C O A W C O A A H W W T A W W U N

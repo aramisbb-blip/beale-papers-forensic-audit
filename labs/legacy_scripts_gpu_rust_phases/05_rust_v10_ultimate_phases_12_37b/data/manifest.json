@@ -1,0 +1,629 @@
+{
+    "project": "Beale V10 Ultimate",
+    "last_updated": "2026-01-25T20:17:23.245833",
+    "version": "10.0.0",
+    "ciphers": [
+        {
+            "id": "B1",
+            "source_file": "curated/beale_cipher1.txt",
+            "description": "Beale Cipher No. 1 - Treasure Location",
+            "checksum": "196803e18579c5b52868295ea8323415636f197e55db934119e80aa391a2027b",
+            "size_bytes": 1855,
+            "status": "ready"
+        },
+        {
+            "id": "B1_F999",
+            "source_file": "curated/beale_cipher1_filtered_999.txt",
+            "description": "Beale Cipher No. 1 - Filtered (Numbers > 999 removed)",
+            "checksum": "51f2572fad544a5df9cc1a28bbbf119a9454ffb707806ebaf636d310e87075e1",
+            "size_bytes": 1760,
+            "status": "ready"
+        },
+        {
+            "id": "B1_F1320",
+            "source_file": "curated/beale_cipher1_filtered_1320.txt",
+            "description": "Beale Cipher No. 1 - Filtered (Numbers > 1320 removed)",
+            "checksum": "e0304830e4dc42d465785cdfed52b0507fcd28d81fcf8653010ac25b057efb0d",
+            "size_bytes": 1805,
+            "status": "ready"
+        },
+        {
+            "id": "B1_EXPLODED",
+            "source_file": "curated/beale_cipher1_exploded_markers.txt",
+            "description": "Beale Cipher No. 1 - Markers exploded into digits",
+            "checksum": "07a9a8e1d2059c21105d418ccb129810c0e3fe4dfc232a989abd906e789191e9",
+            "size_bytes": 1885,
+            "status": "ready"
+        },
+        {
+            "id": "B1_EXPLODED_PAIRS",
+            "source_file": "curated/beale_cipher1_exploded_pairs.txt",
+            "description": "Beale Cipher No. 1 - Markers exploded into pairs of digits",
+            "checksum": "9916be31804725f18a33fbc4d771966e73c69affe2acdb4d6f3d5d9f8d5f4d07",
+            "size_bytes": 1862,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FIRST",
+            "source_file": "curated/beale_cipher1_marker_first_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by first digit",
+            "checksum": "df96b7dadbd5ed6f692b771c5465cd1d39b5d91f63390129012a6c16480572d3",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_SECOND",
+            "source_file": "curated/beale_cipher1_marker_second_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by second digit",
+            "checksum": "f1a6dfeed02a6e4a108ba29ec26f0d8c948ddf1a53c15bee44344da7dc80a92b",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_THIRD",
+            "source_file": "curated/beale_cipher1_marker_third_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by third digit",
+            "checksum": "fc28a8effad77d52b510ecb2bffeced3d4fd19c07f6e87b925e34cff612c177c",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FOURTH",
+            "source_file": "curated/beale_cipher1_marker_fourth_digit.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by fourth digit",
+            "checksum": "0fae578f9d28eedbd1d7be58f5019d15b166c46de3e5c75ce8a7c2dddcd3a2dc",
+            "size_bytes": 1825,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_FIRST_TWO",
+            "source_file": "curated/beale_cipher1_marker_first_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by first two digits",
+            "checksum": "650e5c9398298078a762688b2e639d37b2c32818d5d731451133f0d978a826f3",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_LAST_TWO",
+            "source_file": "curated/beale_cipher1_marker_last_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by last two digits",
+            "checksum": "d3a9942be646b5ebcae743b976600e84eeeb894ada55d0b251241c8e5ad68b1e",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B1_MARKER_MIDDLE_TWO",
+            "source_file": "curated/beale_cipher1_marker_middle_two_digits.txt",
+            "description": "Beale Cipher No. 1 - Markers replaced by middle two digits",
+            "checksum": "c788066be84ee496d7225097df58b64739c9524dadd113cefc5c14b239225261",
+            "size_bytes": 1835,
+            "status": "ready"
+        },
+        {
+            "id": "B2",
+            "source_file": "curated/beale_cipher2.txt",
+            "description": "Beale Cipher No. 2 - Treasure Contents",
+            "checksum": "46841a40c7973f4dd621d5151d5246ff3b3f06d2ae7574fbf026703cc13b1c28",
+            "size_bytes": 2593,
+            "status": "ready"
+        },
+        {
+            "id": "B3",
+            "source_file": "curated/beale_cipher3.txt",
+            "description": "Beale Cipher No. 3 - Heirs List",
+            "checksum": "34f04d1f40a494a288ffa7e57fdf65a09251a3512eba158ac44a86a13784a07b",
+            "size_bytes": 2122,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_0",
+            "source_file": "curated/beale_cipher1_block_0.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 0",
+            "checksum": "7f74a669e0cf0df8e946ae456356ed7750cd81e24a0fa789476a28a0213d2af5",
+            "start_index_in_original": 0,
+            "start_markers": [],
+            "size_bytes": 9,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_1",
+            "source_file": "curated/beale_cipher1_block_1.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 1",
+            "checksum": "4ed18738376de86eadf25d2cb839ce3f8e5e69a2c95ed0aa6fe0828ad8aecd89",
+            "start_index_in_original": 3,
+            "start_markers": [
+                1701
+            ],
+            "size_bytes": 16,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_2",
+            "source_file": "curated/beale_cipher1_block_2.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 2",
+            "checksum": "c77697fd191d92745b5a5208ff487e903dfcc2d83c9304c2ba2614d7d6c5bf2c",
+            "start_index_in_original": 8,
+            "start_markers": [
+                1629
+            ],
+            "size_bytes": 83,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_3",
+            "source_file": "curated/beale_cipher1_block_3.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 3",
+            "checksum": "3c54c098517acd60967ae4e49321ba3c72e42ee33d8a8422d1042473612511e4",
+            "start_index_in_original": 33,
+            "start_markers": [
+                2018
+            ],
+            "size_bytes": 497,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_4",
+            "source_file": "curated/beale_cipher1_block_4.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 4",
+            "checksum": "54bb1640b3503449bb06c5a02d0fa7c5733815b2d7cc7b7431839d65ce89e317",
+            "start_index_in_original": 170,
+            "start_markers": [
+                2160,
+                1780
+            ],
+            "size_bytes": 779,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_5",
+            "source_file": "curated/beale_cipher1_block_5.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 5",
+            "checksum": "4c9cd494b6e9edb843f8b0927aca123c6128f0ea1058f3efa2a988f0628f4a9d",
+            "start_index_in_original": 390,
+            "start_markers": [
+                1496,
+                1817
+            ],
+            "size_bytes": 183,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_6",
+            "source_file": "curated/beale_cipher1_block_6.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 6",
+            "checksum": "2ad5fa473ec197a6f36039e5e8818ef4f253b6ea496037cadbd9176613ede8d7",
+            "start_index_in_original": 442,
+            "start_markers": [
+                1431
+            ],
+            "size_bytes": 42,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_7",
+            "source_file": "curated/beale_cipher1_block_7.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 7",
+            "checksum": "d818af9cf309d90fcf15ca603c25ca2c35db1efa697f24bca4c5e00b3b2d994d",
+            "start_index_in_original": 454,
+            "start_markers": [
+                1706
+            ],
+            "size_bytes": 152,
+            "status": "ready"
+        },
+        {
+            "id": "B1_BLOCK_8",
+            "source_file": "curated/beale_cipher1_block_8.txt",
+            "description": "Beale Cipher No. 1 - Segmented Block 8",
+            "checksum": "fdb2c5043799d2e7a40fd72d785d399e3fc845425691d45f90721880afc698f8",
+            "start_index_in_original": 495,
+            "start_markers": [
+                2906
+            ],
+            "size_bytes": 86,
+            "status": "ready"
+        }
+    ],
+    "dictionaries": [
+        {
+            "id": "DOI_PLAIN",
+            "source_file": "dictionaries/declaration_of_independence_without_names.txt",
+            "type": "book",
+            "description": "Declaration of Independence (standard)",
+            "checksum": "3430239a9c932bc57188af5ccf22713a22f154d0eee5f3a2127d7e42b3bf43dd",
+            "word_count": 1321,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_HEADED",
+            "source_file": "dictionaries/doi_without_names_headed.txt",
+            "type": "book",
+            "description": "DOI (standard) with 'declaration of independence' header",
+            "checksum": "b12924e64c653b19641ca90f583f29468efeba994e4be41d409119ef219c7e6b",
+            "word_count": 1324,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_FULL",
+            "source_file": "dictionaries/declaration_of_independence_with_names.txt",
+            "type": "book",
+            "description": "Declaration of Independence with Signers",
+            "checksum": "03cef24c9f4607010ff8118328fbc0bf9e5487bf51c4f5d41138cf71a77ff1b8",
+            "word_count": 1460,
+            "status": "ready"
+        },
+        {
+            "id": "DOI_FULL_HEADED",
+            "source_file": "dictionaries/doi_with_names_headed.txt",
+            "type": "book",
+            "description": "DOI (Full) with 'declaration of independence' header",
+            "checksum": "8b28d981eae4697bab431a4ad72d489b472cf48bc22c78a80d334effaae34491",
+            "word_count": 1463,
+            "status": "ready"
+        },
+        {
+            "id": "C2_DECIPHERED",
+            "source_file": "dictionaries/beale_cipher2_deciphered.txt",
+            "type": "book",
+            "description": "Deciphered text from Cipher 2",
+            "checksum": "362910322bab3ac7328ab9ca732ae44949229ff7d24621167368de1b4128fba9",
+            "word_count": 163,
+            "status": "ready"
+        },
+        {
+            "id": "SEMANTIC_CORE",
+            "source_file": "dictionaries/semantic_keywords.txt",
+            "type": "keyword_list",
+            "description": "Merged semantic keywords from V5/V6",
+            "checksum": "b29b683e8fbbbc8ba9486f641a6217ec33b7f6fa415f6bb344b568285be3a371",
+            "word_count": 344,
+            "status": "ready"
+        }
+    ],
+    "keys": [
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_DOI_C2_PART02",
+            "source_file": "keys/hybrid/keys_cross_doi_c2_part02.txt",
+            "category": "hybrid",
+            "checksum": "e0f1fea718209d46c14ba032edc72d880e952ce679e97abbb2a2cea07981ce51",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_DOI_C2_PART03",
+            "source_file": "keys/hybrid/keys_cross_doi_c2_part03.txt",
+            "category": "hybrid",
+            "checksum": "7b9e88dd960e2d5646e104bc57ec57a82b23b66c19080183fde586698e109958",
+            "key_count": 129185,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_DOI_C2_PART01",
+            "source_file": "keys/hybrid/keys_cross_doi_c2_part01.txt",
+            "category": "hybrid",
+            "checksum": "8a7f142f1ba9f83ecbd73696cf1effb3342a422329c522977768485aef0d0b3a",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART02",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part02.txt",
+            "category": "hybrid",
+            "checksum": "56e72888f892204f05f99149765ab584095fd2a6ef17f63498b3f46e7e946581",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART07",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part07.txt",
+            "category": "hybrid",
+            "checksum": "ce8f4d18a6daaed55ea60717440fc27308aab85362a7c81cf532bf4bb8ce66e6",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART02",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part02.txt",
+            "category": "hybrid",
+            "checksum": "5834b3363f5a70052566e31685928dce62aea62f61b177e5ec04b0870e8e9df3",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART06",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part06.txt",
+            "category": "hybrid",
+            "checksum": "aeeb3fee542a714d4b41a9a3ff8e4ae60493d0218a4567cd2f748190b7427639",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART08",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part08.txt",
+            "category": "hybrid",
+            "checksum": "d49377a6c1af6b1c4862e441f59a5d2f9fb0c1198fba95d73f0375041ea6ed47",
+            "key_count": 96853,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART09",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part09.txt",
+            "category": "hybrid",
+            "checksum": "995f2ad11a957806004f69aa7f6f9ca61af4b4849c09565f70d0fbeb7e8ada84",
+            "key_count": 171227,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART08",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part08.txt",
+            "category": "hybrid",
+            "checksum": "2f51e0e87df5eb65ca1a201f5c5ab067244ea6ddbd7867a79a445756d81c20b3",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART01",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part01.txt",
+            "category": "hybrid",
+            "checksum": "d52297927814ba58e7ef611e36ab8d4662e343827912f2fe7763303b1208968e",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART03",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part03.txt",
+            "category": "hybrid",
+            "checksum": "59f9b1aeb4f3ef69b4773664a7923f91ec052e8b60887b73bf484dc752aec656",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART06",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part06.txt",
+            "category": "hybrid",
+            "checksum": "d087f36716a456a54e9c3e62d5a69dbc6648e101bffc34a1bed55f86c3521e67",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART03",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part03.txt",
+            "category": "hybrid",
+            "checksum": "7bdb0e9ddcfc0ede77f260b6b9ec6b5a46fb425af7395980ed840f8dd408a88e",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART04",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part04.txt",
+            "category": "hybrid",
+            "checksum": "93fcea07f5c4e55ba8905482830000058bef4770d98ccd08ad48d74d84b5f296",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_C2_PART02",
+            "source_file": "keys/hybrid/keys_cross_sem_c2_part02.txt",
+            "category": "hybrid",
+            "checksum": "705bcdc03cfb400c7b98058cab81ec12430723a0ae6abb0f7c473d28717e32de",
+            "key_count": 76192,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART07",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part07.txt",
+            "category": "hybrid",
+            "checksum": "c17bae503d7fd4fbfef609673fdf6cc6c9def4149c6ad75a95bd3f7e97905b9f",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART05",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part05.txt",
+            "category": "hybrid",
+            "checksum": "57f9de240edd9b0a8771d4f39fba2144d822aa2e929187c5345afc44623f102b",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_COMBOS_PART01",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_combos_part01.txt",
+            "category": "hybrid",
+            "checksum": "f7b767bf90bbc1aa5db3a49166cdf952db5ef5b4660b5a47b45103e603f2acaa",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART05",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part05.txt",
+            "category": "hybrid",
+            "checksum": "04fad2534ed1f345586004353dceb4f7fe695b966d5b4269e6296bfe48a00de7",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_DOI_FULL_PART04",
+            "source_file": "keys/hybrid/keys_cross_sem_doi_full_part04.txt",
+            "category": "hybrid",
+            "checksum": "5699d977039d5aaed368c472b3bfe3b8fe2384f13b0357c34e1bce14e9f5b0c7",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_HYBRID_KEYS_CROSS_SEM_C2_PART01",
+            "source_file": "keys/hybrid/keys_cross_sem_c2_part01.txt",
+            "category": "hybrid",
+            "checksum": "b7510480bdedf79bd5525324d055b34580ca405cefd95fe1f43753fabc0fe81d",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_NUMERIC_KEYS_MARKER_EXPLOSIONS",
+            "source_file": "keys/numeric/keys_marker_explosions.txt",
+            "category": "numeric",
+            "checksum": "89cf7b1fe5d7c2079fedfb7938499a2cd6898a208aa38bd3c0c8e30c45633ef5",
+            "key_count": 225,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_HYBRID_KEYS_MASSIVE_SEMANTIC_COMBOS_PART01",
+            "source_file": "keys/semantic_hybrid/keys_massive_semantic_combos_part01.txt",
+            "category": "semantic_hybrid",
+            "checksum": "8122553ddfc625fbb7f363e1e1a383ddfd2ddf834f73c1afdec5dea7781e9a1c",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_HYBRID_KEYS_MASSIVE_SEMANTIC_COMBOS_PART03",
+            "source_file": "keys/semantic_hybrid/keys_massive_semantic_combos_part03.txt",
+            "category": "semantic_hybrid",
+            "checksum": "28defc36f245a1ed19b7c6293f8336f269d2924005249611a3e7957607db6303",
+            "key_count": 70396,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_HYBRID_KEYS_MASSIVE_SEMANTIC_COMBOS_PART02",
+            "source_file": "keys/semantic_hybrid/keys_massive_semantic_combos_part02.txt",
+            "category": "semantic_hybrid",
+            "checksum": "23442cdcdf3eb8d68ff7aa2299b9b666341bea667f37d9c7597f1cc86da60193",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_STOPSPADE_REFINEMENT",
+            "source_file": "keys/semantic/keys_stopspade_refinement.txt",
+            "category": "semantic",
+            "checksum": "a95a477dbb01303314ca969e28639c1df170c446afd0861f193ccb7883626eab",
+            "key_count": 811,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_FINE_TUNING",
+            "source_file": "keys/semantic/keys_fine_tuning.txt",
+            "category": "semantic",
+            "checksum": "9b82e5da62bff48b12f313a542f0a701c9236a54786546bea60e8e50c4b08301",
+            "key_count": 6,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_FROM_DOI",
+            "source_file": "keys/semantic/keys_from_doi.txt",
+            "category": "semantic",
+            "checksum": "2a0316f1ee814913c524819f9cd1a931e74f1f028f7bac145e8e995358091634",
+            "key_count": 614,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_MASTER_UNIQUE",
+            "source_file": "keys/semantic/keys_master_unique.txt",
+            "category": "semantic",
+            "checksum": "2ddb2d550c9631b3672371c8100d136d25dc74804303acc17b1324592be78e82",
+            "key_count": 956,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_COMBINED_DOUBLE",
+            "source_file": "keys/semantic/keys_combined_double.txt",
+            "category": "semantic",
+            "checksum": "ec76b211a8910311f7b92377ff3bd00cff17cc51855fb987ebc8c9a9cc0b0573",
+            "key_count": 124616,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEY_DYNAMIC_MARKER_SUMS",
+            "source_file": "keys/semantic/key_dynamic_marker_sums.txt",
+            "category": "semantic",
+            "checksum": "a501991260f0ab18c95538fad2fc5ba502641f2eceb7c03ed09d687c22eb6a11",
+            "key_count": 17,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_SUFFIX_BEALE",
+            "source_file": "keys/semantic/keys_suffix_beale.txt",
+            "category": "semantic",
+            "checksum": "813249299b07dc93c873034e81123b1ed64875c7ac48420652b774cbfea7f34f",
+            "key_count": 4783,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_DERIVED_PHASE15",
+            "source_file": "keys/semantic/keys_derived_phase15.txt",
+            "category": "semantic",
+            "checksum": "7c29b99555b301a78dd4b44a31536285a6f0d2fd8351fb61a55a98f010665799",
+            "key_count": 3,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_COMBO_ANCHORS_NAMES_V1",
+            "source_file": "keys/semantic/combo_anchors_names_v1.txt",
+            "category": "semantic",
+            "checksum": "c219f1388de9c464e697554481c9f13c5284f05879394a9a9492818c446bf0f0",
+            "key_count": 4357,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_ALL_INDIVIDUAL_DICTIONARY_WORDS",
+            "source_file": "keys/semantic/keys_all_individual_dictionary_words.txt",
+            "category": "semantic",
+            "checksum": "d6f38f7e7b2c975a8f81be07279c1f0ffe6b8ba6f5ffbd8b223f3459fa796d9e",
+            "key_count": 2532,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_FROM_SEMANTIC_CORE",
+            "source_file": "keys/semantic/keys_from_semantic_core.txt",
+            "category": "semantic",
+            "checksum": "6c86737b733f76630ef39e3105c30e3f2817424dc2c364970767d56b89295b1d",
+            "key_count": 343,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_SEMANTIC_KEYS_FROM_C2",
+            "source_file": "keys/semantic/keys_from_c2.txt",
+            "category": "semantic",
+            "checksum": "26b581b86a9e8ec4fa46a3e2036a723c2a6dbe8ca5e41460b721a07a6fd6914b",
+            "key_count": 89,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_GEOGRAPHIC_KEYS_GEOGRAPHIC_TARGETED_PART02",
+            "source_file": "keys/geographic/keys_geographic_targeted_part02.txt",
+            "category": "geographic",
+            "checksum": "4e803f127b196984c6021fd2919eca87093d3d374a7fe3dd0af0a523f5a8745d",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_GEOGRAPHIC_KEYS_GEOGRAPHIC_TARGETED_PART05",
+            "source_file": "keys/geographic/keys_geographic_targeted_part05.txt",
+            "category": "geographic",
+            "checksum": "5d8c716aca131df36531d74b81c727f361000511796bdeb96678cf625a561c4d",
+            "key_count": 183509,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_GEOGRAPHIC_KEYS_GEOGRAPHIC_TARGETED_PART03",
+            "source_file": "keys/geographic/keys_geographic_targeted_part03.txt",
+            "category": "geographic",
+            "checksum": "ab0363465b78b336bef8c574e2a13a4706524af4df7e172931a19bf62b34bd28",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_GEOGRAPHIC_KEYS_GEOGRAPHIC_TARGETED_PART04",
+            "source_file": "keys/geographic/keys_geographic_targeted_part04.txt",
+            "category": "geographic",
+            "checksum": "63f0a5159e6164d81fcf3a76a70b3899c502333885527000123c9cccdcdbedb5",
+            "key_count": 200000,
+            "status": "ready"
+        },
+        {
+            "id": "KEY_GEOGRAPHIC_KEYS_GEOGRAPHIC_TARGETED_PART01",
+            "source_file": "keys/geographic/keys_geographic_targeted_part01.txt",
+            "category": "geographic",
+            "checksum": "f6e751aa9b8ee8ebc3373f3af6710d4595573551e547fbe4ae6feb0bac440f41",
+            "key_count": 200000,
+            "status": "ready"
+        }
+    ]
+}

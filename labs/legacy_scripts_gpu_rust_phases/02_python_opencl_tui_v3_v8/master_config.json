@@ -1,0 +1,39 @@
+{
+  "system_id": "BEALE_VIGENERE_MUTANT_V6",
+  "protocol_version": "1.5",
+  "network": {
+    "buffer_ip": "127.0.0.1",
+    "producer_port": 5000,
+    "analyzer_port": 6000,
+    "monitor_port": 7000,
+    "handshake_retry_seconds": 5
+  },
+  "gpu_settings": {
+    "devices_to_use": [0, 1],
+    "vowel_threshold_pct": 35.0,
+    "max_temp_limit": 85
+  },
+  "vigenere_settings": {
+    "mode": "DICTIONARY", 
+    "use_mutations": true,
+    "dictionary_words": ["BEALE", "VIRGINIA", "LYNCHBURG", "SAMUEL", "COLE", "TREASURE", "STLOUIS", "RICHMOND"],
+    "brute_force": {
+      "range_start": -27,
+      "range_end": 27,
+      "key_length": 4
+    }
+  },
+  "cipher_settings": {
+    "file": "beale_cipher2.txt",
+    "target_ranges": [{"start_pos": 0, "length": 500}]
+  },
+  "dictionary_settings": {
+    "file": "ords.csv",
+    "index_col": "index",
+    "word_col": "word",
+    "char_pos": "1"
+  },
+  "cpu_analyzer": {
+    "keywords": ["gold", "silver", "beale", "lynchburg", "treasure", "deposited", "money", "iron"]
+  }
+}

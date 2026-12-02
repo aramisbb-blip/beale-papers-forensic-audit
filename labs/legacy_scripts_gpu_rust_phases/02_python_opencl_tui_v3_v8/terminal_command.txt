@@ -1,0 +1,5 @@
+source beale_env/bin/activate
+python3 beale_buffer_fifo_tui.py config.json
+python3 beale_analyzer_cpu_tui.py config.json
+python3 beale_monitor_dashboard.py config.json
+python3 beale_vigenere_breaker_gpu_tui.py config.json

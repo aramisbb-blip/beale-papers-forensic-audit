@@ -1,0 +1,506 @@
+[
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 0,
+    "score": 593.0,
+    "text": "[MarkerKey] [MATCH_0]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777216,
+    "score": 904.0,
+    "text": "[MarkerKey] [MATCH_0]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 1,
+    "score": 1306.0,
+    "text": "[MarkerKey] [MATCH_1]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777217,
+    "score": 1248.0,
+    "text": "[MarkerKey] [MATCH_1]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 2,
+    "score": 1440.0,
+    "text": "[MarkerKey] [MATCH_2]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777218,
+    "score": 1492.0,
+    "text": "[MarkerKey] [MATCH_2]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 3,
+    "score": 802.0,
+    "text": "[MarkerKey] [MATCH_3]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777219,
+    "score": 798.0,
+    "text": "[MarkerKey] [MATCH_3]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 4,
+    "score": 1394.0,
+    "text": "[MarkerKey] [MATCH_4]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777220,
+    "score": 747.0,
+    "text": "[MarkerKey] [MATCH_4]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 5,
+    "score": 1290.0,
+    "text": "[MarkerKey] [MATCH_5]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777221,
+    "score": 930.0,
+    "text": "[MarkerKey] [MATCH_5]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 6,
+    "score": 1233.0,
+    "text": "[MarkerKey] [MATCH_6]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777222,
+    "score": 1085.0,
+    "text": "[MarkerKey] [MATCH_6]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 7,
+    "score": 1483.0,
+    "text": "[MarkerKey] [MATCH_7]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777223,
+    "score": 1346.0,
+    "text": "[MarkerKey] [MATCH_7]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 8,
+    "score": 581.0,
+    "text": "[MarkerKey] [MATCH_8]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777224,
+    "score": 1193.0,
+    "text": "[MarkerKey] [MATCH_8]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 9,
+    "score": 897.0,
+    "text": "[MarkerKey] [MATCH_9]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777225,
+    "score": 1651.0,
+    "text": "[MarkerKey] [MATCH_9]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 10,
+    "score": 1346.0,
+    "text": "[MarkerKey] [MATCH_10]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777226,
+    "score": 1338.0,
+    "text": "[MarkerKey] [MATCH_10]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 11,
+    "score": 914.0,
+    "text": "[MarkerKey] [MATCH_11]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777227,
+    "score": 449.0,
+    "text": "[MarkerKey] [MATCH_11]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 12,
+    "score": 879.0,
+    "text": "[MarkerKey] [MATCH_12]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777228,
+    "score": 1757.0,
+    "text": "[MarkerKey] [MATCH_12]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 13,
+    "score": 1180.0,
+    "text": "[MarkerKey] [MATCH_13]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777229,
+    "score": 779.0,
+    "text": "[MarkerKey] [MATCH_13]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 14,
+    "score": 1589.0,
+    "text": "[MarkerKey] [MATCH_14]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777230,
+    "score": 607.0,
+    "text": "[MarkerKey] [MATCH_14]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 15,
+    "score": 795.0,
+    "text": "[MarkerKey] [MATCH_15]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777231,
+    "score": 1323.0,
+    "text": "[MarkerKey] [MATCH_15]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16,
+    "score": 1194.0,
+    "text": "[MarkerKey] [MATCH_16]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777232,
+    "score": 1351.0,
+    "text": "[MarkerKey] [MATCH_16]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 17,
+    "score": 642.0,
+    "text": "[MarkerKey] [MATCH_17]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777233,
+    "score": 2034.0,
+    "text": "[MarkerKey] [MATCH_17]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 18,
+    "score": 1879.0,
+    "text": "[MarkerKey] [MATCH_18]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777234,
+    "score": 742.0,
+    "text": "[MarkerKey] [MATCH_18]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 19,
+    "score": 883.0,
+    "text": "[MarkerKey] [MATCH_19]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777235,
+    "score": 1380.0,
+    "text": "[MarkerKey] [MATCH_19]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 20,
+    "score": 600.0,
+    "text": "[MarkerKey] [MATCH_20]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777236,
+    "score": 1244.0,
+    "text": "[MarkerKey] [MATCH_20]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 21,
+    "score": 1031.0,
+    "text": "[MarkerKey] [MATCH_21]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777237,
+    "score": 1696.0,
+    "text": "[MarkerKey] [MATCH_21]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 22,
+    "score": 1380.0,
+    "text": "[MarkerKey] [MATCH_22]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777238,
+    "score": 752.0,
+    "text": "[MarkerKey] [MATCH_22]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 23,
+    "score": 1332.0,
+    "text": "[MarkerKey] [MATCH_23]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777239,
+    "score": 432.0,
+    "text": "[MarkerKey] [MATCH_23]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 24,
+    "score": 889.0,
+    "text": "[MarkerKey] [MATCH_24]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777240,
+    "score": 649.0,
+    "text": "[MarkerKey] [MATCH_24]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 25,
+    "score": 615.0,
+    "text": "[MarkerKey] [MATCH_25]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777241,
+    "score": 3545.0,
+    "text": "[MarkerKey] [MATCH_25]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 26,
+    "score": 867.0,
+    "text": "[MarkerKey] [MATCH_26]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777242,
+    "score": 1187.0,
+    "text": "[MarkerKey] [MATCH_26]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 27,
+    "score": 1610.0,
+    "text": "[MarkerKey] [MATCH_27]",
+    "patterns_found": []
+  },
+  {
+    "block_id": 0,
+    "marker_value": 0,
+    "offset": 0,
+    "transformation_id": 16777243,
+    "score": 435.0,
+    "text": "[MarkerKey] [MATCH_27]",
+    "patterns_found": []
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "date": 1777.452,
+    "elevation": 0,
+    "declination": 0.62896,
+    "latitude": 37.41285,
+    "declination_sv": 0.03419,
+    "longitude": -79.6661,
+    "model": "GUFM1777",
+    "year": 1777
+  },
+  {
+    "date": 1786.452,
+    "elevation": 0,
+    "declination": 0.8323,
+    "latitude": 37.41285,
+    "declination_sv": 0.02838,
+    "longitude": -79.6661,
+    "model": "GUFM1786",
+    "year": 1786
+  },
+  {
+    "date": 1798.452,
+    "elevation": 0,
+    "declination": 1.31571,
+    "latitude": 37.41285,
+    "declination_sv": 0.05108,
+    "longitude": -79.6661,
+    "model": "GUFM1798",
+    "year": 1798
+  },
+  {
+    "date": 1800.452,
+    "elevation": 0,
+    "declination": 1.41998,
+    "latitude": 37.41285,
+    "declination_sv": 0.05292,
+    "longitude": -79.6661,
+    "model": "GUFM1800",
+    "year": 1800
+  },
+  {
+    "date": 1817.452,
+    "elevation": 0,
+    "declination": 1.79631,
+    "latitude": 37.41285,
+    "declination_sv": -0.02302,
+    "longitude": -79.6661,
+    "model": "GUFM1817",
+    "year": 1817
+  },
+  {
+    "date": 1820.4535,
+    "elevation": 0,
+    "declination": 1.69237,
+    "latitude": 37.41285,
+    "declination_sv": -0.0463,
+    "longitude": -79.6661,
+    "model": "GUFM1820",
+    "year": 1820
+  },
+  {
+    "date": 1821.452,
+    "elevation": 0,
+    "declination": 1.64307,
+    "latitude": 37.41285,
+    "declination_sv": -0.05226,
+    "longitude": -79.6661,
+    "model": "GUFM1821",
+    "year": 1821
+  },
+  {
+    "date": 1822.452,
+    "elevation": 0,
+    "declination": 1.58911,
+    "latitude": 37.41285,
+    "declination_sv": -0.05643,
+    "longitude": -79.6661,
+    "model": "GUFM1822",
+    "year": 1822
+  },
+  {
+    "date": 1832.4535,
+    "elevation": 0,
+    "declination": 0.96391,
+    "latitude": 37.41285,
+    "declination_sv": -0.03659,
+    "longitude": -79.6661,
+    "model": "GUFM1832",
+    "year": 1832
+  },
+  {
+    "date": 1845.452,
+    "elevation": 0,
+    "declination": 0.85046,
+    "latitude": 37.41285,
+    "declination_sv": -0.03045,
+    "longitude": -79.6661,
+    "model": "GUFM1845",
+    "year": 1845
+  },
+  {
+    "date": 1853.452,
+    "elevation": 0,
+    "declination": 0.66715,
+    "latitude": 37.41285,
+    "declination_sv": -0.0219,
+    "longitude": -79.6661,
+    "model": "GUFM1853",
+    "year": 1853
+  },
+  {
+    "date": 1862.452,
+    "elevation": 0,
+    "declination": 0.32103,
+    "latitude": 37.41285,
+    "declination_sv": -0.0519,
+    "longitude": -79.6661,
+    "model": "GUFM1862",
+    "year": 1862
+  },
+  {
+    "date": 1864.4535,
+    "elevation": 0,
+    "declination": 0.21906,
+    "latitude": 37.41285,
+    "declination_sv": -0.04896,
+    "longitude": -79.6661,
+    "model": "GUFM1864",
+    "year": 1864
+  },
+  {
+    "date": 1875.452,
+    "elevation": 0,
+    "declination": -0.44567,
+    "latitude": 37.41285,
+    "declination_sv": -0.08965,
+    "longitude": -79.6661,
+    "model": "GUFM1875",
+    "year": 1875
+  },
+  {
+    "date": 1880.4535,
+    "elevation": 0,
+    "declination": -0.92908,
+    "latitude": 37.41285,
+    "declination_sv": -0.08398,
+    "longitude": -79.6661,
+    "model": "GUFM1880",
+    "year": 1880
+  },
+  {
+    "date": 1885.452,
+    "elevation": 0,
+    "declination": -1.25375,
+    "latitude": 37.41285,
+    "declination_sv": -0.04677,
+    "longitude": -79.6661,
+    "model": "GUFM1885",
+    "year": 1885
+  },
+  {
+    "date": 1900.452,
+    "elevation": 0,
+    "declination": -2.0898,
+    "latitude": 37.41285,
+    "declination_sv": -0.03781,
+    "longitude": -79.6661,
+    "model": "IGRF00",
+    "year": 1900
+  },
+  {
+    "date": 2025.452,
+    "elevation": 0,
+    "declination": -8.99716,
+    "latitude": 37.41285,
+    "declination_sv": -0.00749,
+    "longitude": -79.6661,
+    "model": "IGRF2025",
+    "year": 2025
+  }
+]

@@ -1,0 +1,16 @@
+{
+    "engine": {
+        "threshold": 500.0,
+        "batch_size": 5000,
+        "workgroup_size": 256,
+        "reset_threshold": 999
+    },
+    "paths": {
+        "manifest": "data/manifest.json",
+        "cache": "data/cache",
+        "database": "results/beale_master_findings.db"
+    },
+    "logging": {
+        "level": "info"
+    }
+}

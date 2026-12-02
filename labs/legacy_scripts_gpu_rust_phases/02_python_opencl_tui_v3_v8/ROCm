@@ -1,0 +1,8 @@
+# Add official AMD repository
+sudo mkdir -p /etc/apt/keyrings
+wget -qO- https://repo.radeon.com/rocm/rocm.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/rocm.gpg
+echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/rocm.gpg] https://repo.radeon.com/rocm/apt/6.0/ jammy main" | sudo tee /etc/apt/sources.list.d/rocm.list
+
+# Install the AMD OpenCL runtime stack
+sudo apt update
+sudo apt install rocm-opencl-runtime

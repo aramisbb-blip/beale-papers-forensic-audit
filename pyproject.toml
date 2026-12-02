@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beale-papers-forensic-audit"
+version = "1.0.0"
+description = "Reproducible GPU cryptanalysis, typographical causality, eye-scan forensics, and cartometric resection of the 1885 Beale Papers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

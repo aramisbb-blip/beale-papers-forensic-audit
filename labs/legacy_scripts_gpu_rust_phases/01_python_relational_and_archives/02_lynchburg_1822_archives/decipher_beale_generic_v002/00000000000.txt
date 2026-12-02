@@ -1,0 +1,9 @@
+Script Name: decipher_beale_generic_v002.py
+Execution Date: 2026-01-06 22:08:05
+Parameters: dictionary_words.csv, word, 1, I, 0, 0, beale_cipher1.txt, 00000000000.txt
+Statistics:
+ - Total coded items: 520
+ - Successfully deciphered: 511
+ - Unknown/Missing [?]: 9
+------------------------------------------------
+scs [?] etfa [?] gcdottucwftwtaaiwdbaidtt [?] wtbaabbhlaaabwctltfiflkilpeaabpwchotoapppmtralanhaabbccacddeaosdsfdntftatpocacbcddloerifabthifoehuubtttttihpaoafsatahttamtapmaaarompjdrc [?]  [?] tsbcttdaaacpnrbabfdefghiijklmmnohppuwtacmoblsoesswaaispftaotbtfthooaogdwtenclcaasaattarooutawgfesahuailttahettasotteafaascstaitrcabtttaafdonhwtsteaiioatstwttsoiosstaawpiwcpcwsottioiesittdattpiufsfrfabptcwmaitnattoststt [?]  [?] atdatwtattocwtompatsotectttdtbsogcwcdrolitibhpwaaecbcstafaewcr [?] obowltofcctewtafoamttttttoshrisaetoecuso [?] rfihrlwstrasnitpcbtfeftt

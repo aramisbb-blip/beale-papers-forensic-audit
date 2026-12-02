@@ -1,0 +1,54 @@
+# ==============================================================================
+# Public Open-Core Repository Filter (.gitignore)
+# Publishes 100% of reproducible Python/Rust/WGSL code, datasets, and preprint,
+# while keeping 5.9 GB GPU dumps, commercial full-book editions, and private
+# career materials strictly local.
+# ==============================================================================
+
+# 1. Python & OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+
+# 2. Rust / GPU build directories & heavy telemetry dumps (~5.9 GB in labs/)
+**/target/
+*.db
+*.db-journal
+*.db-wal
+*.sqlite
+*.sqlite3
+*.bin
+*.large_source
+*.odt
+*.ods
+labs/**/OLD.*
+labs/**/final_results*/
+labs/**/seed*/
+labs/**/TheBealePapers.pdf
+labs/**/results/
+labs/**/results_archive/
+labs/**/data/cache/
+labs/**/data/keys/
+labs/**/logs/
+labs/**/*.csv
+# Keep small curated historical CSVs from Phase 2 & Phase 16:
+!labs/legacy_scripts_gpu_rust_phases/01_python_relational_and_archives/02_lynchburg_1822_archives/*.csv
+!labs/legacy_scripts_gpu_rust_phases/05_rust_v10_ultimate_phases_12_37b/docs/phases_13_16_ultra_and_c3_manifest/*.csv
+
+# 3. Commercial Full-Book Editions & Local Spanish Monographs (Local Only)
+/docs/
+README_LOCAL_ES.md
+README_EN.md
+paper_cryptologia/COVER_LETTER_CRYPTOLOGIA_EN.md
+
+# 4. Private Career, Resume & Workspace Configs (Local Only)
+career_kit/
+*.code-workspace
